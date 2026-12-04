@@ -1,0 +1,48 @@
+{
+  "label": "Third-party bookshelf image evaluation",
+  "image_id": "20221128_100257_0.jpg",
+  "input_sha256": "ecb79d0ca39f85c0722dbc76804943549011d0d8fddcfd26c07fad272fade382",
+  "model": "gemini-3.8-flash",
+  "started_at": "2026-12-03T16:54:58.347381+00:00",
+  "status": "error",
+  "mode": "pilot",
+  "api_calls_attempted": 1,
+  "sdk_retries_enabled": false,
+  "inference_manifest_sha256": "e732febbf8070d5843edab37998705206a1a80ff78d43df1be3a1d1b1835ac12",
+  "scoring_freeze_sha256": "68bb29e7df37d43c4b960eb4b66db774f4fb34ed7add63e3cce7881bee310b3d",
+  "telemetry": [
+    {
+      "stage": "frame_model",
+      "model": "gemini-3.8-flash",
+      "started_at": "2026-12-03T16:54:58.349382+00:00",
+      "status": "error",
+      "usage": {
+        "candidates_token_count": 2392,
+        "prompt_token_count": 1401,
+        "thoughts_token_count": 2119,
+        "total_token_count": 5912,
+        "prompt_tokens_details": [
+          {
+            "modality": "IMAGE",
+            "token_count": 1100
+          },
+          {
+            "modality": "TEXT",
+            "token_count": 301
+          }
+        ]
+      },
+      "cost": null,
+      "cost_currency": null,
+      "cost_reason": "Provider SDK supplies no billed monetary amount; billing reconciliation required.",
+      "usage_scope": "single_generate_content_response",
+      "error_type": "ValidationError",
+      "latency_ms": 49444.401
+    }
+  ],
+  "error": {
+    "type": "ValidationError",
+    "http_status": null
+  },
+  "finished_at": "2026-12-03T16:55:47.793216+00:00"
+}

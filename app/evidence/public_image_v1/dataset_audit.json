@@ -1,0 +1,78 @@
+{
+  "label": "Third-party bookshelf image evaluation",
+  "selected_image_overlap_candidates": [
+    {
+      "image_a": "20221128_100257_0.jpg",
+      "image_b": "20221128_100257_1.jpg",
+      "shared_annotation_identity_instances": 0,
+      "same_original_photo_prefix": true
+    },
+    {
+      "image_a": "20221128_100257_0.jpg",
+      "image_b": "20221128_100324_1.jpg",
+      "shared_annotation_identity_instances": 0,
+      "same_original_photo_prefix": false
+    },
+    {
+      "image_a": "20221128_100257_1.jpg",
+      "image_b": "20221128_100324_1.jpg",
+      "shared_annotation_identity_instances": 0,
+      "same_original_photo_prefix": false
+    }
+  ],
+  "deduplication_accuracy": "unevaluated: shared catalog identities are not physical-copy correspondence labels; selected split crops are scored independently",
+  "annotation_fields": [
+    "image_name",
+    "mask_id",
+    "title",
+    "author",
+    "tag",
+    "isbn",
+    "not_book",
+    "not_in_db",
+    "segmentation_merged_books",
+    "series",
+    "section",
+    "ocr"
+  ],
+  "verified_metric_dimensions": false,
+  "verified_scale_anchors": false,
+  "calibrated_depth": false,
+  "measurement_accuracy": "unevaluated: no independent metric ground truth supplied in inspected source files",
+  "image_metadata": [
+    {
+      "image_id": "20221128_100257_0.jpg",
+      "pixel_size": [
+        7800,
+        3488
+      ],
+      "exif_tag_names": []
+    },
+    {
+      "image_id": "20221128_100257_1.jpg",
+      "pixel_size": [
+        7800,
+        3139
+      ],
+      "exif_tag_names": []
+    },
+    {
+      "image_id": "20221128_100324_1.jpg",
+      "pixel_size": [
+        9248,
+        3096
+      ],
+      "exif_tag_names": []
+    }
+  ],
+  "inspection_scope": "pinned repository tree and README, annotation CSV, selected image files/EXIF and visual previews; archives contain image files, no integrated calibrated reconstruction",
+  "source_overlap_candidates": {
+    "different_original_photo_pairs_with_10_shared_catalog_identities": 3,
+    "best_pair": [
+      14,
+      "20221128_110358_1.jpg",
+      "20221128_110415_0.jpg"
+    ],
+    "warning": "Catalog identity overlap is only a candidate for physical overlap, not correspondence ground truth."
+  }
+}

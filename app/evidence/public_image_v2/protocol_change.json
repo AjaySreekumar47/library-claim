@@ -1,0 +1,11 @@
+{
+  "declared_at": "2026-12-03T16:59:17.728040+00:00",
+  "previous_run": "../library_dataset",
+  "reason": "Pilot response rejected: coordinates outside normalized 0..1 contract. Added explicit request schema bounds and prompt coordinate range. No coordinate conversion or response repair.",
+  "sample_changed": false,
+  "scoring_changed": false,
+  "prior_api_calls": 1,
+  "prior_errors": 1,
+  "human_legibility": "Unlabelled; only all-annotated title metric permitted. Prior pilot response exists.",
+  "new_pilot_required": true
+}

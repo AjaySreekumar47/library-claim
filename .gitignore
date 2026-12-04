@@ -1,0 +1,22 @@
+# Secrets and local runtime data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+data/
+diagnostics/
+*.sqlite*
+*.db
+*.log
+# Demo/capture artifacts are supplied separately
+*.zip
+*.mp4
+*.webm
+*.mov
+.DS_Store

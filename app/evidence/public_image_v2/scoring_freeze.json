@@ -1,0 +1,10 @@
+{
+  "label": "Third-party bookshelf image evaluation",
+  "frozen_at": "2026-12-03T16:59:17.728040+00:00",
+  "annotation_sha256": "b1663bc2b19e6d777106cb54bd99a65eea964cf7c437a41d935e183069b8c7c6",
+  "title_rule": "exact NFKC/casefold/collapsed whitespace multiset matching per image; duplicate multiplicity capped",
+  "count_rule": "not_book=False annotation rows, including not_in_db books; zero merged-book-region images only; a reference-region count, not a claim of exhaustive physical-book coverage",
+  "legibility_status": "unlabelled; human-legible metric not evaluated",
+  "human_labels": null,
+  "scoring_code_sha256": "64a703344b62948aa0e0e6940b9528f38e8fc5fe859b6be7c4fcbf279c123da7"
+}

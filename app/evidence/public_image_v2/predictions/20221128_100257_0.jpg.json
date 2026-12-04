@@ -1,0 +1,498 @@
+{
+  "label": "Third-party bookshelf image evaluation",
+  "image_id": "20221128_100257_0.jpg",
+  "input_sha256": "ecb79d0ca39f85c0722dbc76804943549011d0d8fddcfd26c07fad272fade382",
+  "model": "gemini-3.8-flash",
+  "started_at": "2026-12-03T17:03:44.981037+00:00",
+  "status": "ok",
+  "mode": "pilot",
+  "api_calls_attempted": 1,
+  "sdk_retries_enabled": false,
+  "inference_manifest_sha256": "7df01a18b193a9de2d2945347b388d5ec011b74794b9d946b7199f9ce59de36e",
+  "scoring_freeze_sha256": "0dfd36851b9ff5b21fd0025ca56c1b1c9dcc68bf224b2b2bd9af4e00ab2b390d",
+  "telemetry": [
+    {
+      "stage": "frame_model",
+      "model": "gemini-3.8-flash",
+      "started_at": "2026-12-03T17:03:44.982782+00:00",
+      "status": "ok",
+      "usage": {
+        "candidates_token_count": 3856,
+        "prompt_token_count": 1426,
+        "thoughts_token_count": 2243,
+        "total_token_count": 7525,
+        "prompt_tokens_details": [
+          {
+            "modality": "IMAGE",
+            "token_count": 1100
+          },
+          {
+            "modality": "TEXT",
+            "token_count": 326
+          }
+        ]
+      },
+      "cost": null,
+      "cost_currency": null,
+      "cost_reason": "Provider SDK supplies no billed monetary amount; billing reconciliation required.",
+      "usage_scope": "single_generate_content_response",
+      "latency_ms": 61927.942
+    }
+  ],
+  "prediction": {
+    "quality": "usable",
+    "candidates": [
+      {
+        "kind": "book",
+        "title": "L'ESPASA I LA LLAV...",
+        "author": "JORDI NOGUÉS",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Hardcover or paperback book with a light blue sky illustration at top and castle motif at bottom.",
+        "location_in_frame": "First book on the far left of the shelf.",
+        "shelf_context": "",
+        "appearance": "Light blue and white spine with black lettering and library label 'N Nog'.",
+        "bbox": [
+          0.016,
+          0.134,
+          0.125,
+          0.978
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "La segona mort de Lorenzo Contini",
+        "author": "Nogués",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Slender red paperback book.",
+        "location_in_frame": "Second book from the left, between the light blue spine and orange spine.",
+        "shelf_context": "",
+        "appearance": "Narrow red spine with black and white logo at the top and library label 'N Nog'.",
+        "bbox": [
+          0.088,
+          0.183,
+          0.147,
+          0.975
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "LA TEVA OMBRA",
+        "author": "JORDI NOPCA",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Bright orange spine book.",
+        "location_in_frame": "Third book from the left.",
+        "shelf_context": "",
+        "appearance": "Vibrant orange spine with black text and library label 'N Nop'.",
+        "bbox": [
+          0.109,
+          0.169,
+          0.194,
+          0.978
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Puja a casa",
+        "author": "Jordi Nopca",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Slim light green book.",
+        "location_in_frame": "Fourth book from the left.",
+        "shelf_context": "",
+        "appearance": "Light green spine with black text and library label 'N Nop'.",
+        "bbox": [
+          0.162,
+          0.24,
+          0.221,
+          0.975
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "ENTRE DOS MUNDOS",
+        "author": "OLIVIER NOREK",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Paperback book with red and black lettering.",
+        "location_in_frame": "Fifth book from the left.",
+        "shelf_context": "",
+        "appearance": "Off-white spine with bold red and black text, gun icon sticker at the top, and label 'N Nor'.",
+        "bbox": [
+          0.185,
+          0.174,
+          0.263,
+          0.975
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "IMPACTO",
+        "author": "OLIVIER NOREK",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Book with vertical blue-grey gradient spine.",
+        "location_in_frame": "Sixth book from the left.",
+        "shelf_context": "",
+        "appearance": "Dark blue and grey spine with white uppercase title, gun sticker at the top, and label 'N Nor'.",
+        "bbox": [
+          0.233,
+          0.222,
+          0.288,
+          0.966
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "No culpes al karma de lo que te pasa por gilipollas",
+        "author": "Laura Norton",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Paperback book with black and red stylized title.",
+        "location_in_frame": "Seventh book from the left.",
+        "shelf_context": "",
+        "appearance": "White spine with black and red text, smiley-face sticker at top, and label 'N Nor'.",
+        "bbox": [
+          0.264,
+          0.176,
+          0.326,
+          0.974
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Gente que viene",
+        "author": "Laura Norton",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Book with light green spine and tree illustration.",
+        "location_in_frame": "Eighth book from the left.",
+        "shelf_context": "",
+        "appearance": "Pale green/yellow spine with illustration at the bottom, smiley sticker at top, and label 'N Nor'.",
+        "bbox": [
+          0.309,
+          0.188,
+          0.37,
+          0.969
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Estupor i tremolors",
+        "author": "Amélie Nothomb",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Very slim white paperback.",
+        "location_in_frame": "Ninth book from the left.",
+        "shelf_context": "",
+        "appearance": "White slim spine with black text and label 'N Not'.",
+        "bbox": [
+          0.354,
+          0.366,
+          0.388,
+          0.969
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Set",
+        "author": "Amélie Nothomb",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Slim white paperback book.",
+        "location_in_frame": "Tenth book from the left.",
+        "shelf_context": "",
+        "appearance": "Slim white spine with title 'Set' at the top and label 'N Not'.",
+        "bbox": [
+          0.366,
+          0.217,
+          0.407,
+          0.975
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Cosmètica de l'enemic",
+        "author": "Amélie Nothomb",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Slim cream paperback book.",
+        "location_in_frame": "Eleventh book from the left.",
+        "shelf_context": "",
+        "appearance": "Cream-colored spine with red and black text and label 'N Not'.",
+        "bbox": [
+          0.388,
+          0.228,
+          0.424,
+          0.969
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Una forma de vida",
+        "author": "Amélie Nothomb",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Very slim pink/cream spine.",
+        "location_in_frame": "Twelfth book from the left.",
+        "shelf_context": "",
+        "appearance": "Narrow spine with pink/red and black lettering and label 'N Not'.",
+        "bbox": [
+          0.403,
+          0.252,
+          0.434,
+          0.968
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Barba blava",
+        "author": "Amélie Nothomb",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Narrow cream paperback book.",
+        "location_in_frame": "Thirteenth book from the left.",
+        "shelf_context": "",
+        "appearance": "Pale cream spine with bold title 'Barba blava' and label 'N Not'.",
+        "bbox": [
+          0.418,
+          0.227,
+          0.45,
+          0.968
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Golpéate el corazón",
+        "author": "Amélie Nothomb",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Narrow pale yellow paperback.",
+        "location_in_frame": "Fourteenth book from the left.",
+        "shelf_context": "",
+        "appearance": "Pale yellow spine with black text and label 'N Not'.",
+        "bbox": [
+          0.434,
+          0.225,
+          0.47,
+          0.968
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "ESTUPOR I TREMOLORS",
+        "author": "AMÉLIE NOTHOMB",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Extremely narrow red spine book.",
+        "location_in_frame": "Fifteenth book from the left.",
+        "shelf_context": "",
+        "appearance": "Narrow bright red spine with white text and label 'N Not'.",
+        "bbox": [
+          0.459,
+          0.334,
+          0.485,
+          0.969
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Les lliçons perilloses",
+        "author": "Alix de Saint-Martin",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Red spine book with yellow and white lettering.",
+        "location_in_frame": "Sixteenth book from the left.",
+        "shelf_context": "",
+        "appearance": "Red spine with yellow and white text and label 'N Nut'.",
+        "bbox": [
+          0.473,
+          0.259,
+          0.523,
+          0.965
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Cuál es tu tormento",
+        "author": "NÚÑEZ",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Pale yellow spine book.",
+        "location_in_frame": "Seventeenth book from the left.",
+        "shelf_context": "",
+        "appearance": "Pale cream/yellow spine with black text and label 'N Nun'.",
+        "bbox": [
+          0.51,
+          0.242,
+          0.544,
+          0.96
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Un hermoso lugar para morir",
+        "author": "MALLA NUNN",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Dark grey/black spine book.",
+        "location_in_frame": "Eighteenth book from the left.",
+        "shelf_context": "",
+        "appearance": "Dark spine with light text, gun icon sticker at top, and label 'N Nun'.",
+        "bbox": [
+          0.539,
+          0.246,
+          0.592,
+          0.97
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "",
+        "author": "JOYCE CAROL OATES",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Narrow blue book with orange top section.",
+        "location_in_frame": "Nineteenth book from the left, immediately left of the dark green 'Mamá' volume.",
+        "shelf_context": "",
+        "appearance": "Blue spine with an orange band at top, white and red publisher logo, and label 'N Oat'.",
+        "bbox": [
+          0.589,
+          0.336,
+          0.632,
+          0.972
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "MAMÁ",
+        "author": "JOYCE CAROL OATES",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Thick dark green spine book.",
+        "location_in_frame": "Twentieth book from the left.",
+        "shelf_context": "",
+        "appearance": "Dark green spine with gold/yellow title 'MAMÁ', white author name, and label 'N Oat'.",
+        "bbox": [
+          0.627,
+          0.15,
+          0.686,
+          0.964
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "INFIEL",
+        "author": "JOYCE CAROL OATES",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Black spine book with red title text.",
+        "location_in_frame": "Twenty-first book from the left.",
+        "shelf_context": "",
+        "appearance": "Black spine with bold red 'INFIEL', white author name, and label 'N Oat'.",
+        "bbox": [
+          0.683,
+          0.165,
+          0.748,
+          0.965
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "LA HIJA DEL SEPULTURERO",
+        "author": "JOYCE CAROL OATES",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Thick light-colored book.",
+        "location_in_frame": "Twenty-second book from the left.",
+        "shelf_context": "",
+        "appearance": "Cream/grey spine with tree branch image, black title, pinkish author name, and label 'N Oat'.",
+        "bbox": [
+          0.738,
+          0.144,
+          0.834,
+          0.968
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "AVE DEL PARAÍSO",
+        "author": "JOYCE CAROL OATES",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Thick light-colored book.",
+        "location_in_frame": "Twenty-third book from the left.",
+        "shelf_context": "",
+        "appearance": "Pale grey/white spine with black and dark purple text and label 'N Oat'.",
+        "bbox": [
+          0.814,
+          0.147,
+          0.898,
+          0.969
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "Una tendra donzella",
+        "author": "Joyce Carol Oates",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "Slim dark grey/black paperback book.",
+        "location_in_frame": "Twenty-fourth book from the left.",
+        "shelf_context": "",
+        "appearance": "Dark charcoal spine with white text, Edicions 62 logo at top, and label 'N Oat'.",
+        "bbox": [
+          0.87,
+          0.194,
+          0.938,
+          0.969
+        ]
+      },
+      {
+        "kind": "book",
+        "title": "EL LEGADO DE MAUDE DONEGAL / EL HIJO SUPERVIVIENTE",
+        "author": "Joyce Carol Oates",
+        "edition": "",
+        "isbn": "",
+        "category": "",
+        "description": "White spine paperback book.",
+        "location_in_frame": "Far right book on the shelf.",
+        "shelf_context": "",
+        "appearance": "White spine with black text, gun icon sticker at top, and label 'N Oat'.",
+        "bbox": [
+          0.908,
+          0.258,
+          0.969,
+          0.969
+        ]
+      }
+    ]
+  },
+  "finished_at": "2026-12-03T17:04:46.909326+00:00"
+}

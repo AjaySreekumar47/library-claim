@@ -1,0 +1,1612 @@
+{
+  "$defs": {
+    "Amendment": {
+      "additionalProperties": false,
+      "properties": {
+        "revision": {
+          "minimum": 0,
+          "title": "Revision",
+          "type": "integer"
+        },
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "captured_at": {
+          "title": "Captured At",
+          "type": "string"
+        },
+        "actor": {
+          "enum": [
+            "voice",
+            "manual"
+          ],
+          "title": "Actor",
+          "type": "string"
+        },
+        "before": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "Before",
+          "type": "object"
+        },
+        "after": {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "title": "After",
+          "type": "object"
+        },
+        "source_turn_id": {
+          "default": "",
+          "title": "Source Turn Id",
+          "type": "string"
+        },
+        "quote": {
+          "default": "",
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "revision",
+        "record_id",
+        "captured_at",
+        "actor",
+        "before",
+        "after"
+      ],
+      "title": "Amendment",
+      "type": "object"
+    },
+    "Book": {
+      "additionalProperties": false,
+      "properties": {
+        "excluded": {
+          "default": false,
+          "title": "Excluded",
+          "type": "boolean"
+        },
+        "exclusion_reason": {
+          "default": "",
+          "title": "Exclusion Reason",
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "shelf": {
+          "default": "",
+          "title": "Shelf",
+          "type": "string"
+        },
+        "position": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Position"
+        },
+        "frame_ref": {
+          "default": "",
+          "title": "Frame Ref",
+          "type": "string"
+        },
+        "status": {
+          "anyOf": [
+            {
+              "enum": [
+                "identified",
+                "unidentified",
+                "needs_appraisal"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Status"
+        },
+        "title": {
+          "default": "",
+          "title": "Title",
+          "type": "string"
+        },
+        "author": {
+          "default": "",
+          "title": "Author",
+          "type": "string"
+        },
+        "edition": {
+          "default": "",
+          "title": "Edition",
+          "type": "string"
+        },
+        "isbn": {
+          "default": "",
+          "title": "Isbn",
+          "type": "string"
+        },
+        "appraisal_note": {
+          "default": "",
+          "title": "Appraisal Note",
+          "type": "string"
+        },
+        "spine_height_cm": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spine Height Cm"
+        },
+        "spine_thickness_cm": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Spine Thickness Cm"
+        },
+        "id_confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Id Confidence"
+        },
+        "replacement_cost": {
+          "$ref": "#/$defs/ReplacementCost"
+        },
+        "used_value": {
+          "$ref": "#/$defs/UsedValue"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "Book",
+      "type": "object"
+    },
+    "CatalogCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "source_url": {
+          "title": "Source Url",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "verified_work",
+            "ambiguous",
+            "not_found",
+            "unavailable"
+          ],
+          "title": "Status",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "observed_title": {
+          "title": "Observed Title",
+          "type": "string"
+        },
+        "observed_author": {
+          "title": "Observed Author",
+          "type": "string"
+        },
+        "matches": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Matches",
+          "type": "array"
+        }
+      },
+      "required": [
+        "record_id",
+        "source_url",
+        "retrieved_at",
+        "status",
+        "reason",
+        "observed_title",
+        "observed_author"
+      ],
+      "title": "CatalogCheck",
+      "type": "object"
+    },
+    "CountryComparison": {
+      "additionalProperties": false,
+      "properties": {
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "country": {
+          "title": "Country",
+          "type": "string"
+        },
+        "currency": {
+          "title": "Currency",
+          "type": "string"
+        },
+        "replacement_cost": {
+          "$ref": "#/$defs/ReplacementCost"
+        },
+        "used_value": {
+          "$ref": "#/$defs/UsedValue"
+        },
+        "reason": {
+          "default": "",
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "record_id",
+        "country",
+        "currency"
+      ],
+      "title": "CountryComparison",
+      "type": "object"
+    },
+    "Dimensions": {
+      "additionalProperties": false,
+      "properties": {
+        "w": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "W"
+        },
+        "h": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "H"
+        },
+        "d": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "D"
+        }
+      },
+      "title": "Dimensions",
+      "type": "object"
+    },
+    "Frame": {
+      "additionalProperties": false,
+      "properties": {
+        "ref": {
+          "minLength": 1,
+          "title": "Ref",
+          "type": "string"
+        },
+        "saved_path": {
+          "default": "",
+          "title": "Saved Path",
+          "type": "string"
+        },
+        "timestamp_s": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Timestamp S"
+        },
+        "captured_at": {
+          "default": "",
+          "title": "Captured At",
+          "type": "string"
+        },
+        "sha256": {
+          "default": "",
+          "title": "Sha256",
+          "type": "string"
+        },
+        "width_px": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Width Px"
+        },
+        "height_px": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Height Px"
+        },
+        "capture_session_id": {
+          "default": "",
+          "maxLength": 100,
+          "title": "Capture Session Id",
+          "type": "string"
+        },
+        "capture_elapsed_s": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Capture Elapsed S"
+        }
+      },
+      "required": [
+        "ref"
+      ],
+      "title": "Frame",
+      "type": "object"
+    },
+    "Item": {
+      "additionalProperties": false,
+      "properties": {
+        "excluded": {
+          "default": false,
+          "title": "Excluded",
+          "type": "boolean"
+        },
+        "exclusion_reason": {
+          "default": "",
+          "title": "Exclusion Reason",
+          "type": "string"
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "category": {
+          "default": "",
+          "title": "Category",
+          "type": "string"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "brand_model": {
+          "default": "",
+          "title": "Brand Model",
+          "type": "string"
+        },
+        "is_print": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Is Print"
+        },
+        "frame_ref": {
+          "default": "",
+          "title": "Frame Ref",
+          "type": "string"
+        },
+        "dimensions_cm": {
+          "$ref": "#/$defs/Dimensions"
+        },
+        "status": {
+          "anyOf": [
+            {
+              "enum": [
+                "priced",
+                "range",
+                "needs_appraisal"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Status"
+        },
+        "replacement_cost": {
+          "$ref": "#/$defs/ItemCost"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "Item",
+      "type": "object"
+    },
+    "ItemCost": {
+      "additionalProperties": false,
+      "properties": {
+        "low": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Low"
+        },
+        "high": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "High"
+        },
+        "source": {
+          "default": "",
+          "title": "Source",
+          "type": "string"
+        },
+        "url": {
+          "default": "",
+          "title": "Url",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "default": "",
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "currency": {
+          "default": "",
+          "title": "Currency",
+          "type": "string"
+        },
+        "provenance": {
+          "items": {
+            "$ref": "#/$defs/OfferEvidence"
+          },
+          "title": "Provenance",
+          "type": "array"
+        }
+      },
+      "title": "ItemCost",
+      "type": "object"
+    },
+    "MeasurementAssessment": {
+      "additionalProperties": false,
+      "properties": {
+        "status": {
+          "const": "unsupported_capture",
+          "default": "unsupported_capture",
+          "title": "Status",
+          "type": "string"
+        },
+        "assessed_at": {
+          "title": "Assessed At",
+          "type": "string"
+        },
+        "assessed_revision": {
+          "minimum": 0,
+          "title": "Assessed Revision",
+          "type": "integer"
+        },
+        "proposed_method": {
+          "default": "calibrated multi-view reconstruction with an in-sweep rigid metric board",
+          "title": "Proposed Method",
+          "type": "string"
+        },
+        "confidence": {
+          "default": null,
+          "title": "Confidence",
+          "type": "null"
+        },
+        "anchor": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ScaleAnchor"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "room_shape": {
+          "default": "unknown",
+          "enum": [
+            "unknown",
+            "rectangular",
+            "non_rectangular"
+          ],
+          "title": "Room Shape",
+          "type": "string"
+        },
+        "wall_coverage": {
+          "default": "unknown",
+          "enum": [
+            "unknown",
+            "incomplete",
+            "reported_complete"
+          ],
+          "title": "Wall Coverage",
+          "type": "string"
+        },
+        "frame_refs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Frame Refs",
+          "type": "array"
+        },
+        "issues": {
+          "items": {
+            "$ref": "#/$defs/ReviewEntry"
+          },
+          "title": "Issues",
+          "type": "array"
+        }
+      },
+      "required": [
+        "assessed_at",
+        "assessed_revision"
+      ],
+      "title": "MeasurementAssessment",
+      "type": "object"
+    },
+    "ObservationSource": {
+      "additionalProperties": false,
+      "properties": {
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "basis": {
+          "enum": [
+            "visual",
+            "user"
+          ],
+          "title": "Basis",
+          "type": "string"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        },
+        "frame_ref": {
+          "default": "",
+          "title": "Frame Ref",
+          "type": "string"
+        },
+        "source_turn_id": {
+          "default": "",
+          "title": "Source Turn Id",
+          "type": "string"
+        },
+        "shelf_context": {
+          "default": "",
+          "title": "Shelf Context",
+          "type": "string"
+        },
+        "appearance": {
+          "default": "",
+          "title": "Appearance",
+          "type": "string"
+        },
+        "bbox": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Bbox",
+          "type": "array"
+        },
+        "observed_text": {
+          "default": "",
+          "title": "Observed Text",
+          "type": "string"
+        },
+        "observed_author": {
+          "default": "",
+          "title": "Observed Author",
+          "type": "string"
+        },
+        "association": {
+          "default": "unresolved",
+          "title": "Association",
+          "type": "string"
+        },
+        "visual_signature": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Visual Signature",
+          "type": "array"
+        }
+      },
+      "required": [
+        "record_id",
+        "basis",
+        "note"
+      ],
+      "title": "ObservationSource",
+      "type": "object"
+    },
+    "OfferEvidence": {
+      "additionalProperties": false,
+      "properties": {
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "api_url": {
+          "title": "Api Url",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "country": {
+          "title": "Country",
+          "type": "string"
+        },
+        "currency": {
+          "title": "Currency",
+          "type": "string"
+        },
+        "amount": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            }
+          ],
+          "title": "Amount"
+        },
+        "condition": {
+          "title": "Condition",
+          "type": "string"
+        },
+        "source_type": {
+          "default": "marketplace_asking_price",
+          "title": "Source Type",
+          "type": "string"
+        },
+        "match_basis": {
+          "title": "Match Basis",
+          "type": "string"
+        },
+        "source_document": {
+          "additionalProperties": true,
+          "title": "Source Document",
+          "type": "object"
+        },
+        "source_sha256": {
+          "title": "Source Sha256",
+          "type": "string"
+        },
+        "conversion": {
+          "additionalProperties": true,
+          "title": "Conversion",
+          "type": "object"
+        },
+        "excludes": {
+          "default": "Shipping and additional checkout taxes/fees; not a completed-sale valuation.",
+          "title": "Excludes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "url",
+        "api_url",
+        "retrieved_at",
+        "country",
+        "currency",
+        "amount",
+        "condition",
+        "match_basis",
+        "source_document",
+        "source_sha256"
+      ],
+      "title": "OfferEvidence",
+      "type": "object"
+    },
+    "PricingCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "country": {
+          "title": "Country",
+          "type": "string"
+        },
+        "currency": {
+          "title": "Currency",
+          "type": "string"
+        },
+        "checked_at": {
+          "title": "Checked At",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "appraisal_evidence": {
+          "items": {
+            "$ref": "#/$defs/OfferEvidence"
+          },
+          "title": "Appraisal Evidence",
+          "type": "array"
+        }
+      },
+      "required": [
+        "record_id",
+        "country",
+        "currency",
+        "checked_at",
+        "reason"
+      ],
+      "title": "PricingCheck",
+      "type": "object"
+    },
+    "ReplacementCost": {
+      "additionalProperties": false,
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount"
+        },
+        "source": {
+          "default": "",
+          "title": "Source",
+          "type": "string"
+        },
+        "url": {
+          "default": "",
+          "title": "Url",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "default": "",
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "converted": {
+          "default": false,
+          "title": "Converted",
+          "type": "boolean"
+        },
+        "currency": {
+          "default": "",
+          "title": "Currency",
+          "type": "string"
+        },
+        "provenance": {
+          "items": {
+            "$ref": "#/$defs/OfferEvidence"
+          },
+          "title": "Provenance",
+          "type": "array"
+        }
+      },
+      "title": "ReplacementCost",
+      "type": "object"
+    },
+    "ReviewEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "ref_id": {
+          "title": "Ref Id",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "ref_id",
+        "reason"
+      ],
+      "title": "ReviewEntry",
+      "type": "object"
+    },
+    "Room": {
+      "additionalProperties": false,
+      "properties": {
+        "length_m": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Length M"
+        },
+        "width_m": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Width M"
+        },
+        "height_m": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Height M"
+        },
+        "floor_area_m2": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Floor Area M2"
+        },
+        "wall_area_m2": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Wall Area M2"
+        },
+        "shelved_wall_area_m2": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shelved Wall Area M2"
+        },
+        "scale_method": {
+          "default": "",
+          "title": "Scale Method",
+          "type": "string"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        }
+      },
+      "title": "Room",
+      "type": "object"
+    },
+    "ScaleAnchor": {
+      "additionalProperties": false,
+      "properties": {
+        "preset": {
+          "anyOf": [
+            {
+              "const": "US Letter (portrait)",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Preset"
+        },
+        "frame_ref": {
+          "minLength": 1,
+          "title": "Frame Ref",
+          "type": "string"
+        },
+        "description": {
+          "maxLength": 1000,
+          "minLength": 1,
+          "title": "Description",
+          "type": "string"
+        },
+        "width_m": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0.0,
+              "minimum": 0.0,
+              "type": "number"
+            }
+          ],
+          "title": "Width M"
+        },
+        "height_m": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0.0,
+              "minimum": 0.0,
+              "type": "number"
+            }
+          ],
+          "title": "Height M"
+        },
+        "dimension_source": {
+          "maxLength": 2000,
+          "minLength": 1,
+          "title": "Dimension Source",
+          "type": "string"
+        },
+        "corners": {
+          "items": {
+            "maxItems": 2,
+            "minItems": 2,
+            "prefixItems": [
+              {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              },
+              {
+                "maximum": 1,
+                "minimum": 0,
+                "type": "number"
+              }
+            ],
+            "type": "array"
+          },
+          "maxItems": 4,
+          "title": "Corners",
+          "type": "array"
+        }
+      },
+      "required": [
+        "frame_ref",
+        "description",
+        "width_m",
+        "height_m",
+        "dimension_source"
+      ],
+      "title": "ScaleAnchor",
+      "type": "object"
+    },
+    "Sweep": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "default": "",
+          "title": "Id",
+          "type": "string"
+        },
+        "captured_at": {
+          "default": "",
+          "title": "Captured At",
+          "type": "string"
+        },
+        "device": {
+          "default": "",
+          "title": "Device",
+          "type": "string"
+        },
+        "duration_s": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Duration S"
+        },
+        "country": {
+          "default": "",
+          "title": "Country",
+          "type": "string"
+        },
+        "currency": {
+          "default": "",
+          "title": "Currency",
+          "type": "string"
+        }
+      },
+      "title": "Sweep",
+      "type": "object"
+    },
+    "TesterPriceCheck": {
+      "additionalProperties": false,
+      "properties": {
+        "record_id": {
+          "title": "Record Id",
+          "type": "string"
+        },
+        "isbn": {
+          "title": "Isbn",
+          "type": "string"
+        },
+        "manually_verified": {
+          "const": true,
+          "default": true,
+          "title": "Manually Verified",
+          "type": "boolean"
+        },
+        "verified_at": {
+          "title": "Verified At",
+          "type": "string"
+        },
+        "label": {
+          "default": "Tester-supplied printed ISBN; separate pricing experiment, excluded from claim totals",
+          "title": "Label",
+          "type": "string"
+        },
+        "country": {
+          "title": "Country",
+          "type": "string"
+        },
+        "currency": {
+          "title": "Currency",
+          "type": "string"
+        },
+        "replacement_cost": {
+          "$ref": "#/$defs/ReplacementCost"
+        },
+        "used_value": {
+          "$ref": "#/$defs/UsedValue"
+        },
+        "reason": {
+          "default": "",
+          "title": "Reason",
+          "type": "string"
+        },
+        "provider_usage": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Provider Usage",
+          "type": "array"
+        }
+      },
+      "required": [
+        "record_id",
+        "isbn",
+        "verified_at",
+        "country",
+        "currency"
+      ],
+      "title": "TesterPriceCheck",
+      "type": "object"
+    },
+    "Totals": {
+      "additionalProperties": false,
+      "properties": {
+        "book_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Book Count",
+          "type": "integer"
+        },
+        "books_identified": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Books Identified",
+          "type": "integer"
+        },
+        "books_unidentified": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Books Unidentified",
+          "type": "integer"
+        },
+        "shelf_run_m": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shelf Run M"
+        },
+        "books_replacement_cost": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Books Replacement Cost"
+        },
+        "books_used_value": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Books Used Value"
+        },
+        "items_replacement_cost_low": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Items Replacement Cost Low"
+        },
+        "items_replacement_cost_high": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Items Replacement Cost High"
+        },
+        "excluded_from_totals": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Excluded From Totals",
+          "type": "integer"
+        },
+        "books_needs_appraisal": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Books Needs Appraisal",
+          "type": "integer"
+        },
+        "books_status_unknown": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Books Status Unknown",
+          "type": "integer"
+        },
+        "missing_spine_thickness_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Missing Spine Thickness Count",
+          "type": "integer"
+        },
+        "missing_book_replacement_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Missing Book Replacement Count",
+          "type": "integer"
+        },
+        "missing_book_used_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Missing Book Used Count",
+          "type": "integer"
+        },
+        "missing_item_range_count": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Missing Item Range Count",
+          "type": "integer"
+        }
+      },
+      "title": "Totals",
+      "type": "object"
+    },
+    "UnresolvedObservation": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "frame_ref": {
+          "title": "Frame Ref",
+          "type": "string"
+        },
+        "candidate": {
+          "additionalProperties": true,
+          "title": "Candidate",
+          "type": "object"
+        },
+        "visual_signature": {
+          "items": {
+            "type": "number"
+          },
+          "title": "Visual Signature",
+          "type": "array"
+        },
+        "possible_record_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Possible Record Ids",
+          "type": "array"
+        },
+        "reason": {
+          "default": "Repeat or distinct physical copy not established; omitted from active totals.",
+          "title": "Reason",
+          "type": "string"
+        },
+        "resolved_record_id": {
+          "default": "",
+          "title": "Resolved Record Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "frame_ref",
+        "candidate"
+      ],
+      "title": "UnresolvedObservation",
+      "type": "object"
+    },
+    "UsedValue": {
+      "additionalProperties": false,
+      "properties": {
+        "amount": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Amount"
+        },
+        "source": {
+          "default": "",
+          "title": "Source",
+          "type": "string"
+        },
+        "url": {
+          "default": "",
+          "title": "Url",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "default": "",
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "condition_assumed": {
+          "default": "",
+          "title": "Condition Assumed",
+          "type": "string"
+        },
+        "currency": {
+          "default": "",
+          "title": "Currency",
+          "type": "string"
+        },
+        "provenance": {
+          "items": {
+            "$ref": "#/$defs/OfferEvidence"
+          },
+          "title": "Provenance",
+          "type": "array"
+        }
+      },
+      "title": "UsedValue",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "sweep": {
+      "$ref": "#/$defs/Sweep"
+    },
+    "room": {
+      "$ref": "#/$defs/Room"
+    },
+    "books": {
+      "items": {
+        "$ref": "#/$defs/Book"
+      },
+      "title": "Books",
+      "type": "array"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/Item"
+      },
+      "title": "Items",
+      "type": "array"
+    },
+    "totals": {
+      "$ref": "#/$defs/Totals"
+    },
+    "review_queue": {
+      "items": {
+        "$ref": "#/$defs/ReviewEntry"
+      },
+      "title": "Review Queue",
+      "type": "array"
+    },
+    "frames": {
+      "items": {
+        "$ref": "#/$defs/Frame"
+      },
+      "title": "Frames",
+      "type": "array"
+    },
+    "observation_sources": {
+      "items": {
+        "$ref": "#/$defs/ObservationSource"
+      },
+      "title": "Observation Sources",
+      "type": "array"
+    },
+    "unresolved_observations": {
+      "items": {
+        "$ref": "#/$defs/UnresolvedObservation"
+      },
+      "title": "Unresolved Observations",
+      "type": "array"
+    },
+    "amendments": {
+      "items": {
+        "$ref": "#/$defs/Amendment"
+      },
+      "title": "Amendments",
+      "type": "array"
+    },
+    "catalog_checks": {
+      "items": {
+        "$ref": "#/$defs/CatalogCheck"
+      },
+      "title": "Catalog Checks",
+      "type": "array"
+    },
+    "pricing_checks": {
+      "items": {
+        "$ref": "#/$defs/PricingCheck"
+      },
+      "title": "Pricing Checks",
+      "type": "array"
+    },
+    "tester_price_checks": {
+      "items": {
+        "$ref": "#/$defs/TesterPriceCheck"
+      },
+      "title": "Tester Price Checks",
+      "type": "array"
+    },
+    "country_comparisons": {
+      "items": {
+        "$ref": "#/$defs/CountryComparison"
+      },
+      "title": "Country Comparisons",
+      "type": "array"
+    },
+    "pricing_usage": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Pricing Usage",
+      "type": "array"
+    },
+    "measurement_assessment": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MeasurementAssessment"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "measurement_estimate": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Measurement Estimate"
+    }
+  },
+  "title": "ClaimPacket",
+  "type": "object"
+}

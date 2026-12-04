@@ -1,0 +1,55 @@
+{
+  "label": "Third-party bookshelf image evaluation",
+  "prepared_at": "2026-12-03T16:59:17.161003+00:00",
+  "selection_sha256": "d97435e8479aadaea8e90d6e17620fe2b67eca02a4e46c8eb0f61e7c50e8254c",
+  "model": "gemini-3.8-flash",
+  "prompt_sha256": "e9dff5115175abb3ecb162e703ee9dad11d27de5ce13b0308ac246f444e28f17",
+  "generation_schema_sha256": "ed19db60b38d24c357ca37766cd8f4066a8f3861ae4b733928583d0ba65c1165",
+  "preprocessing": "Pillow EXIF transpose, RGB, max width 960, aspect retained, JPEG quality 85; fixed before pilot, mirrors default browser frame size/quality (different JPEG encoder).",
+  "images": [
+    {
+      "image_id": "20221128_100257_0.jpg",
+      "path": "model_inputs/20221128_100257_0.jpg",
+      "sha256": "ecb79d0ca39f85c0722dbc76804943549011d0d8fddcfd26c07fad272fade382",
+      "source_sha256": "2ea9022c018c1ebdc2280d82efe8e4365b7b8874bbfd7d696ca495fda292e26d",
+      "source_dimensions": [
+        7800,
+        3488
+      ],
+      "model_dimensions": [
+        960,
+        429
+      ]
+    },
+    {
+      "image_id": "20221128_100257_1.jpg",
+      "path": "model_inputs/20221128_100257_1.jpg",
+      "sha256": "fb1893c15a8a71a0a836e2d984f2331f335dc7c51b66c708d3e08eeed290121a",
+      "source_sha256": "3008197b89ddbbbf86aff586086ac6f4824aace3142acb8066049aad9ade4b9f",
+      "source_dimensions": [
+        7800,
+        3139
+      ],
+      "model_dimensions": [
+        960,
+        386
+      ]
+    },
+    {
+      "image_id": "20221128_100324_1.jpg",
+      "path": "model_inputs/20221128_100324_1.jpg",
+      "sha256": "3512fed3384330de2ddfe5c6eb71092f771c9a134829d74396e33bdbe2beb7a9",
+      "source_sha256": "4208f44f37c855b84789ba5495524b86076cfb90b7915ba8f08f415338a9b126",
+      "source_dimensions": [
+        9248,
+        3096
+      ],
+      "model_dimensions": [
+        960,
+        321
+      ]
+    }
+  ],
+  "catalog_calls_permitted": false,
+  "model_inputs": "Only preprocessed JPEG bytes plus existing vision.PROMPT; no annotations, inventory, OCR labels or image counts."
+}

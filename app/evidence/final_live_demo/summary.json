@@ -1,0 +1,177 @@
+{
+  "label": "Small live demo; user-owned capture",
+  "recording_url": "https://www.loom.com/share/481b140a6a1b45379036b82c82e4d147",
+  "recording_duration_seconds_user_reported": 205,
+  "pairing_basis": "User designated this recording and original ZIP as the matching pair; video playback not independently verified",
+  "server_timer_seconds": 346.881,
+  "live_session_latency_ms": [
+    182081.9
+  ],
+  "original_filename": "small-live-demo (2).zip",
+  "export_sha256": "ea85976f017fd76f082737ded5552c6c2534a8304e70fde880797010c67438b2",
+  "sweep_id": "38822e8934f9457ba3729c89a6c66941",
+  "final_revision": 17,
+  "book_records": 3,
+  "active_books": 2,
+  "excluded_books": 1,
+  "items": 1,
+  "voice_amendments": 2,
+  "amendments": [
+    {
+      "revision": 9,
+      "record_id": "389b67425a4141d89034b6577544bc14",
+      "captured_at": "2026-12-03T18:25:00.048342+00:00",
+      "actor": "voice",
+      "before": {
+        "excluded": false,
+        "exclusion_reason": ""
+      },
+      "after": {
+        "excluded": true,
+        "exclusion_reason": "Skip the book on the right. Since it's borrowed."
+      },
+      "source_turn_id": "3b344f006fa943229d6166de581b7e01",
+      "quote": "Skip the book on the right. Since it's borrowed."
+    },
+    {
+      "revision": 16,
+      "record_id": "39ee8d6e8af947b7a72db62da4b4b93f",
+      "captured_at": "2026-12-03T18:26:19.342930+00:00",
+      "actor": "voice",
+      "before": {
+        "title": "20th century Boys 1"
+      },
+      "after": {
+        "title": "20th Century Boys"
+      },
+      "source_turn_id": "c1166ca45cea4624abd7305766f9ab6d",
+      "quote": "Can you correct the 20th Century Boys 1 title to just 20th Century Boys, please?"
+    }
+  ],
+  "unresolved_observations": 8,
+  "unresolved_kinds": {
+    "item": 8
+  },
+  "frame_count": 113,
+  "frame_hashes_verified": true,
+  "latency_ms": {
+    "live_setup": {
+      "n": 1,
+      "min": 349.571,
+      "median": 349.571,
+      "max": 349.571
+    },
+    "capture_persistence": {
+      "n": 113,
+      "min": 7.405,
+      "median": 11.984,
+      "max": 117.639
+    },
+    "frame_model": {
+      "n": 13,
+      "min": 7055.818,
+      "median": 12251.982,
+      "max": 20037.823
+    },
+    "frame_reconciliation_and_persistence": {
+      "n": 12,
+      "min": 12.557,
+      "median": 24.009999999999998,
+      "max": 37.553
+    },
+    "catalog_retrieval": {
+      "n": 3,
+      "min": 1682.178,
+      "median": 1778.157,
+      "max": 1876.393
+    },
+    "catalog_persistence": {
+      "n": 3,
+      "min": 11.245,
+      "median": 12.65,
+      "max": 27.487
+    },
+    "inventory_mutation": {
+      "n": 2,
+      "min": 19.707,
+      "median": 27.4445,
+      "max": 35.182
+    },
+    "live_session": {
+      "n": 1,
+      "min": 182081.9,
+      "median": 182081.9,
+      "max": 182081.9
+    }
+  },
+  "telemetry_status_counts": [
+    {
+      "stage": "live_setup",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "stage": "live_model_usage",
+      "status": "snapshot",
+      "count": 15
+    },
+    {
+      "stage": "capture_persistence",
+      "status": "ok",
+      "count": 113
+    },
+    {
+      "stage": "frame_model",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "stage": "frame_reconciliation_and_persistence",
+      "status": "ok",
+      "count": 12
+    },
+    {
+      "stage": "catalog_retrieval",
+      "status": "not_found",
+      "count": 1
+    },
+    {
+      "stage": "catalog_persistence",
+      "status": "ok",
+      "count": 3
+    },
+    {
+      "stage": "catalog_retrieval",
+      "status": "ambiguous",
+      "count": 1
+    },
+    {
+      "stage": "catalog_retrieval",
+      "status": "verified_work",
+      "count": 1
+    },
+    {
+      "stage": "inventory_mutation",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "stage": "frame_model",
+      "status": "cancelled",
+      "count": 1
+    },
+    {
+      "stage": "live_session",
+      "status": "completed",
+      "count": 1
+    }
+  ],
+  "limitations": [
+    "Eight unresolved non-book sightings remain outside active inventory.",
+    "Book identity status remains provisional/unidentified despite readable titles.",
+    "Frozen sweep country/currency are empty and duration_s is null; retained unchanged.",
+    "No successful dimensions or sourced prices in frozen packet.",
+    "No independent ground truth or full-room accuracy evaluation.",
+    "Server creation-to-freeze timer differs from user-reported video duration; no duration rewritten."
+  ]
+}

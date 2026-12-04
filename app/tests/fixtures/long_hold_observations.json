@@ -1,0 +1,722 @@
+{
+  "label": "Real saved long-hold observations; not synthetic recognition accuracy",
+  "source_sha256": "155c5bb8934a8f7b28680f9dfcad21c9d27d4d7bfa83ce4e0304914f4b741ffb",
+  "original_active_count": 8,
+  "amendment": {
+    "revision": 12,
+    "record_id": "c76cb702a9f44f60a077aa04758e54d3",
+    "captured_at": "2026-12-03T17:56:32.022636+00:00",
+    "actor": "voice",
+    "before": {
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    "after": {
+      "excluded": true,
+      "exclusion_reason": "Okay, so if I tell you to skip the book on the right because it's borrowed."
+    },
+    "source_turn_id": "57c1abf0c037469fbb0a0714ddeda8a8",
+    "quote": "Okay, so if I tell you to skip the book on the right because it's borrowed."
+  },
+  "amendment_via_tool": true,
+  "frames": [
+    {
+      "frame": {
+        "ref": "6a1f95f912cc42e6b17c46df46b526f7",
+        "saved_path": "frames/6a1f95f912cc42e6b17c46df46b526f7.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T17:55:17.090674+00:00",
+        "sha256": "74a6e7a4860aaf859b674025bc53e053a44fccfafbb7a41336b0c57de00d7452",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "9ba590ab-9a4d-4af5-a8a8-425c92cddd88",
+        "capture_elapsed_s": 0.1069
+      },
+      "ingested_at": "2026-12-03T17:55:26.979863+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "BODY",
+            "author": "",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Held vertically in the center foreground, on the left side of the small stack of books.; quality: usable",
+            "shelf_context": "",
+            "appearance": "Lime-green spine with dark text reading 'BODY' towards the base.",
+            "bbox": [
+              0.546,
+              0.757,
+              0.595,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "",
+            "author": "",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Held vertically in the center foreground between two other books.; quality: usable",
+            "shelf_context": "",
+            "appearance": "Dark purple spine with white vertical lettering.",
+            "bbox": [
+              0.584,
+              0.788,
+              0.629,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Held vertically in the center foreground, rightmost book in the stack.; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black spine with white text reading 'Satoshi Kon' and faint lettering below it.",
+            "bbox": [
+              0.617,
+              0.794,
+              0.681,
+              1.0
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.0,
+          0.0,
+          0.5269097222222222,
+          0.08680555555555555,
+          0.009548611111111112,
+          0.012152777777777778,
+          0.022569444444444444,
+          0.059027777777777776,
+          0.017361111111111112,
+          0.006944444444444444,
+          0.008680555555555556,
+          0.003472222222222222,
+          0.1892361111111111,
+          0.057291666666666664,
+          0.0
+        ],
+        [
+          0.001736111111111111,
+          0.0,
+          0.03993055555555555,
+          0.017361111111111112,
+          0.0026041666666666665,
+          0.0,
+          0.017361111111111112,
+          0.051215277777777776,
+          0.06163194444444445,
+          0.1579861111111111,
+          0.12586805555555555,
+          0.014756944444444444,
+          0.3628472222222222,
+          0.1449652777777778,
+          0.001736111111111111
+        ],
+        [
+          0.046875,
+          0.019965277777777776,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.006076388888888889,
+          0.0546875,
+          0.0642361111111111,
+          0.043402777777777776,
+          0.006944444444444444,
+          0.005208333333333333,
+          0.5642361111111112,
+          0.18055555555555555,
+          0.0078125
+        ]
+      ],
+      "original_operation": {
+        "revision": 1,
+        "record_ids": [
+          "f076b966c15447288171677b734aca5c",
+          "7dce66afda474bfca8eb4e858a8bacfa",
+          "fea9a4a747234991ad7146a5ca37727d"
+        ],
+        "frame_ref": "6a1f95f912cc42e6b17c46df46b526f7",
+        "quality": "usable",
+        "associated": 0,
+        "created": 3
+      }
+    },
+    {
+      "frame": {
+        "ref": "47136e9d5171498eb4fe1be58ef11602",
+        "saved_path": "frames/47136e9d5171498eb4fe1be58ef11602.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T17:55:29.433552+00:00",
+        "sha256": "4caf4c1ac76d0981d6a1f345d92bca84aa98dee41183430aab3cd5415e4b5fbe",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "9ba590ab-9a4d-4af5-a8a8-425c92cddd88",
+        "capture_elapsed_s": 12.5049
+      },
+      "ingested_at": "2026-12-03T17:55:46.475479+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu Translated by Ken Liu",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: held in hand, leftmost book; quality: usable",
+            "shelf_context": "",
+            "appearance": "bright lime green spine with bold light green and white lettering, Tor logo at the top",
+            "bbox": [
+              0.315,
+              0.0,
+              0.395,
+              0.985
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys",
+            "author": "NAOKI URASAWA",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: held in hand, between the green book and Dream Fossil; quality: usable",
+            "shelf_context": "",
+            "appearance": "dark patterned spine with magenta and white lettering, marked with number 1 and Viz logo",
+            "bbox": [
+              0.393,
+              0.09,
+              0.473,
+              0.949
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: held in hand, rightmost book; quality: usable",
+            "shelf_context": "",
+            "appearance": "black spine with white text reading Dream FOSSIL and The Complete Stories of Satoshi Kon",
+            "bbox": [
+              0.468,
+              0.106,
+              0.553,
+              0.942
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.0008680555555555555,
+          0.0026041666666666665,
+          0.4140625,
+          0.1987847222222222,
+          0.006944444444444444,
+          0.005208333333333333,
+          0.005208333333333333,
+          0.078125,
+          0.008680555555555556,
+          0.0,
+          0.0,
+          0.0,
+          0.012152777777777778,
+          0.1762152777777778,
+          0.09114583333333333
+        ],
+        [
+          0.013888888888888888,
+          0.001736111111111111,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.001736111111111111,
+          0.12760416666666666,
+          0.1605902777777778,
+          0.0763888888888889,
+          0.1701388888888889,
+          0.1310763888888889,
+          0.2517361111111111,
+          0.0642361111111111,
+          0.0008680555555555555
+        ],
+        [
+          0.0008680555555555555,
+          0.010416666666666666,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.006944444444444444,
+          0.3854166666666667,
+          0.043402777777777776,
+          0.008680555555555556,
+          0.0008680555555555555,
+          0.0008680555555555555,
+          0.265625,
+          0.2760416666666667,
+          0.0008680555555555555
+        ]
+      ],
+      "original_operation": {
+        "revision": 3,
+        "record_ids": [
+          "38edbf64a1c3449b909e4990d6c95b2c",
+          "035ee2c5b1664a8392f710aa93fa89f3",
+          "44206c444e304f8fa3ec59cb4cc2fdb8"
+        ],
+        "frame_ref": "47136e9d5171498eb4fe1be58ef11602",
+        "quality": "usable",
+        "associated": 0,
+        "created": 3
+      }
+    },
+    {
+      "frame": {
+        "ref": "a4d0afcc9c9c4cceb5ff0854214f6aaf",
+        "saved_path": "frames/a4d0afcc9c9c4cceb5ff0854214f6aaf.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T17:55:52.837516+00:00",
+        "sha256": "3272b55f570db3186da6261ff868f0c229eb838fe973008eef91e72183b5ece7",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "9ba590ab-9a4d-4af5-a8a8-425c92cddd88",
+        "capture_elapsed_s": 35.9108
+      },
+      "ingested_at": "2026-12-03T17:56:08.969806+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu Translated by Ken Liu",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Leftmost book held up in center-left of frame; quality: usable",
+            "shelf_context": "",
+            "appearance": "Lime green and black spine with large white and green capital lettering.",
+            "bbox": [
+              0.343,
+              0.0,
+              0.432,
+              0.971
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys 1",
+            "author": "NAOKI URASAWA",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Middle book held vertically in center of frame; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black spine with dark purple mottled texture, bright pink title text and white author name.",
+            "bbox": [
+              0.423,
+              0.062,
+              0.505,
+              0.939
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Rightmost book held up in center of frame; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black spine with white and blue lettering and a stylized logo near the bottom.",
+            "bbox": [
+              0.499,
+              0.081,
+              0.589,
+              0.933
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.0,
+          0.0026041666666666665,
+          0.3307291666666667,
+          0.18836805555555555,
+          0.013888888888888888,
+          0.003472222222222222,
+          0.0078125,
+          0.078125,
+          0.025173611111111112,
+          0.0,
+          0.0,
+          0.0,
+          0.022569444444444444,
+          0.2092013888888889,
+          0.11805555555555555
+        ],
+        [
+          0.008680555555555556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0008680555555555555,
+          0.12065972222222222,
+          0.1701388888888889,
+          0.07552083333333333,
+          0.21354166666666666,
+          0.14149305555555555,
+          0.08506944444444445,
+          0.1831597222222222,
+          0.0008680555555555555
+        ],
+        [
+          0.0008680555555555555,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.001736111111111111,
+          0.015625,
+          0.3697916666666667,
+          0.025173611111111112,
+          0.0026041666666666665,
+          0.006944444444444444,
+          0.006944444444444444,
+          0.16319444444444445,
+          0.3888888888888889,
+          0.018229166666666668
+        ]
+      ],
+      "original_operation": {
+        "revision": 7,
+        "record_ids": [
+          "38edbf64a1c3449b909e4990d6c95b2c",
+          "035ee2c5b1664a8392f710aa93fa89f3",
+          "44206c444e304f8fa3ec59cb4cc2fdb8"
+        ],
+        "frame_ref": "a4d0afcc9c9c4cceb5ff0854214f6aaf",
+        "quality": "usable",
+        "associated": 3,
+        "created": 0
+      }
+    },
+    {
+      "frame": {
+        "ref": "5d77af4a450f47f8a2ae819f12f76e7e",
+        "saved_path": "frames/5d77af4a450f47f8a2ae819f12f76e7e.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T17:56:10.031771+00:00",
+        "sha256": "6feb9d7109904aca33e4ecbbbcb3287c77602bfe17f2978acd7040887068efc9",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "9ba590ab-9a4d-4af5-a8a8-425c92cddd88",
+        "capture_elapsed_s": 53.1025
+      },
+      "ingested_at": "2026-12-03T17:56:19.356082+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu Translated by Ken Liu",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Leftmost book held in the person's hand; quality: usable",
+            "shelf_context": "",
+            "appearance": "Lime green spine with white and yellow lettering and a Tor logo at top.",
+            "bbox": [
+              0.32,
+              0.0,
+              0.405,
+              0.945
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys 1",
+            "author": "NAOKI URASAWA",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Middle book held in the person's hand; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black spine with bold pink title text, white author text, and volume number 1.",
+            "bbox": [
+              0.398,
+              0.091,
+              0.478,
+              0.912
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL The Complete Stories of Satoshi Kon",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Rightmost book held in the person's hand; quality: usable",
+            "shelf_context": "",
+            "appearance": "Dark charcoal/black spine with blue cursive and white block title lettering.",
+            "bbox": [
+              0.465,
+              0.096,
+              0.556,
+              0.901
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.014756944444444444,
+          0.006076388888888889,
+          0.3897569444444444,
+          0.17708333333333334,
+          0.005208333333333333,
+          0.006076388888888889,
+          0.0026041666666666665,
+          0.0720486111111111,
+          0.017361111111111112,
+          0.0,
+          0.0,
+          0.0008680555555555555,
+          0.05295138888888889,
+          0.18836805555555555,
+          0.06684027777777778
+        ],
+        [
+          0.012152777777777778,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0008680555555555555,
+          0.1015625,
+          0.10503472222222222,
+          0.05295138888888889,
+          0.1875,
+          0.14322916666666666,
+          0.3090277777777778,
+          0.0842013888888889,
+          0.003472222222222222
+        ],
+        [
+          0.0008680555555555555,
+          0.001736111111111111,
+          0.0,
+          0.0,
+          0.0008680555555555555,
+          0.0,
+          0.003472222222222222,
+          0.3229166666666667,
+          0.0798611111111111,
+          0.006076388888888889,
+          0.0,
+          0.0,
+          0.2482638888888889,
+          0.2803819444444444,
+          0.05555555555555555
+        ]
+      ],
+      "original_operation": {
+        "revision": 8,
+        "record_ids": [
+          "60b7693e119c4a2e87e87a0985a9ffd4",
+          "a2dee9e05e1b47988ce0052b26a3acad",
+          "c76cb702a9f44f60a077aa04758e54d3"
+        ],
+        "frame_ref": "5d77af4a450f47f8a2ae819f12f76e7e",
+        "quality": "usable",
+        "associated": 0,
+        "created": 3
+      }
+    },
+    {
+      "frame": {
+        "ref": "d7e76e9c49194f3181ebcd1646c4d5b8",
+        "saved_path": "frames/d7e76e9c49194f3181ebcd1646c4d5b8.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T17:56:25.740840+00:00",
+        "sha256": "d460ac4d987d9328bdb918aaada97f4124fe598b41821395141a790787fa1591",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "9ba590ab-9a4d-4af5-a8a8-425c92cddd88",
+        "capture_elapsed_s": 68.8109
+      },
+      "ingested_at": "2026-12-03T17:56:39.226780+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Leftmost book held in hands; quality: usable",
+            "shelf_context": "",
+            "appearance": "Lime green spine with white and yellow lettering, Tor logo at top, blue back cover edge visible",
+            "bbox": [
+              0.301,
+              0.0,
+              0.399,
+              0.947
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys",
+            "author": "NAOKI URASAWA",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Middle book held in hands; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black spine with dark red cloudy background, white author name, pink title lettering, and volume 1 marking",
+            "bbox": [
+              0.38,
+              0.093,
+              0.472,
+              0.915
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Frame analysis candidate; location: Rightmost book held in hands; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black spine with white and light blue text reading 'The Complete Stories of Satoshi Kon' and 'Dream FOSSIL'",
+            "bbox": [
+              0.448,
+              0.094,
+              0.552,
+              0.9
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.0390625,
+          0.003472222222222222,
+          0.3237847222222222,
+          0.15625,
+          0.009548611111111112,
+          0.0026041666666666665,
+          0.004340277777777778,
+          0.08159722222222222,
+          0.0078125,
+          0.0,
+          0.0026041666666666665,
+          0.012152777777777778,
+          0.06597222222222222,
+          0.1484375,
+          0.1423611111111111
+        ],
+        [
+          0.004340277777777778,
+          0.0,
+          0.0,
+          0.013888888888888888,
+          0.003472222222222222,
+          0.0008680555555555555,
+          0.0026041666666666665,
+          0.14756944444444445,
+          0.10850694444444445,
+          0.04600694444444445,
+          0.140625,
+          0.125,
+          0.3159722222222222,
+          0.0842013888888889,
+          0.006944444444444444
+        ],
+        [
+          0.001736111111111111,
+          0.0008680555555555555,
+          0.0,
+          0.0,
+          0.0,
+          0.0026041666666666665,
+          0.015625,
+          0.3420138888888889,
+          0.059895833333333336,
+          0.006076388888888889,
+          0.005208333333333333,
+          0.0,
+          0.21006944444444445,
+          0.2621527777777778,
+          0.09375
+        ]
+      ],
+      "original_operation": {
+        "revision": 13,
+        "record_ids": [
+          "38edbf64a1c3449b909e4990d6c95b2c",
+          "035ee2c5b1664a8392f710aa93fa89f3",
+          "44206c444e304f8fa3ec59cb4cc2fdb8"
+        ],
+        "frame_ref": "d7e76e9c49194f3181ebcd1646c4d5b8",
+        "quality": "usable",
+        "associated": 3,
+        "created": 0
+      }
+    }
+  ],
+  "expected_active_counts": [
+    3,
+    3,
+    3,
+    3,
+    2,
+    2
+  ]
+}

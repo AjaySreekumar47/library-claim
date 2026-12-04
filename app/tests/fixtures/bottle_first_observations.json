@@ -1,0 +1,945 @@
+{
+  "label": "Real bottle-first saved observations; exclusion is not present in this capture",
+  "source_sha256": "7114b7b7869fa1fe62af41efd1e2e159822be7e18a4f7533c1e48e5b7f24c8f7",
+  "original_active_count": 0,
+  "frames": [
+    {
+      "frame": {
+        "ref": "59410d8e5a6448b79a5d066d73f211a4",
+        "saved_path": "frames/59410d8e5a6448b79a5d066d73f211a4.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T18:13:46.611198+00:00",
+        "sha256": "52e2a7412d8c067a1074ebbcd32bea1281980b443d2d427addbe5482bcdde7b2",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "db78201a-6055-4ada-ad0b-5bfebc41a0c1",
+        "capture_elapsed_s": 0.1342
+      },
+      "ingested_at": "2026-12-03T18:13:52.918323+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "item",
+            "category": "water bottle",
+            "description": "Large purple and translucent blue plastic water bottle with drinking spout",
+            "location_in_frame": "Frame analysis candidate; location: Foreground on the left side of the frame; quality: usable",
+            "appearance": "Translucent purple/blue plastic body with dark blue cap and handle",
+            "shelf_context": "",
+            "bbox": [
+              0.0,
+              0.565,
+              0.197,
+              1.0
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.07378472222222222,
+          0.013020833333333334,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.19618055555555555,
+          0.06076388888888889,
+          0.1310763888888889,
+          0.04513888888888889,
+          0.0008680555555555555,
+          0.4001736111111111,
+          0.07899305555555555
+        ]
+      ],
+      "original_operation": {
+        "revision": 1,
+        "record_ids": [
+          "5a8de2bcd8374b9196a205620b768bf7"
+        ],
+        "frame_ref": "59410d8e5a6448b79a5d066d73f211a4",
+        "quality": "usable",
+        "associated": 0,
+        "created": 1,
+        "unresolved_observation_ids": []
+      }
+    },
+    {
+      "frame": {
+        "ref": "26856b44b9a343d69efb558e26ee93da",
+        "saved_path": "frames/26856b44b9a343d69efb558e26ee93da.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T18:13:55.847327+00:00",
+        "sha256": "0598cecc02a478565a0c609a57f476cef33e509507b0a65d40f027e664e712ab",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "db78201a-6055-4ada-ad0b-5bfebc41a0c1",
+        "capture_elapsed_s": 9.4369
+      },
+      "ingested_at": "2026-12-03T18:14:50.984165+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu Translated by Ken Liu",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Leftmost book held in hand",
+            "shelf_context": "",
+            "appearance": "Bright lime green spine with white title lettering and Tor logo at top",
+            "bbox": [
+              0.284,
+              0.128,
+              0.352,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys 1",
+            "author": "NAOKI URASAWA",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Middle book held in hand",
+            "shelf_context": "",
+            "appearance": "Black spine with pink title lettering, white author name, and VIZ logo at top",
+            "bbox": [
+              0.351,
+              0.191,
+              0.442,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Rightmost book held in hand",
+            "shelf_context": "",
+            "appearance": "Thick dark spine with white title text and subtitle The Complete Stories of Satoshi Kon",
+            "bbox": [
+              0.435,
+              0.208,
+              0.556,
+              1.0
+            ]
+          },
+          {
+            "kind": "item",
+            "title": "",
+            "author": "",
+            "edition": "",
+            "isbn": "",
+            "category": "water bottle",
+            "description": "Plastic water bottle with purple lid and clear/purple container",
+            "location_in_frame": "Lower left foreground",
+            "shelf_context": "",
+            "appearance": "Purple cap and transparent bottle with purple contents",
+            "bbox": [
+              0.0,
+              0.563,
+              0.199,
+              1.0
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.0026041666666666665,
+          0.03211805555555555,
+          0.6467013888888888,
+          0.08680555555555555,
+          0.0008680555555555555,
+          0.0,
+          0.003472222222222222,
+          0.006076388888888889,
+          0.0026041666666666665,
+          0.0,
+          0.0,
+          0.001736111111111111,
+          0.059895833333333336,
+          0.12586805555555555,
+          0.03125
+        ],
+        [
+          0.06163194444444445,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.005208333333333333,
+          0.15538194444444445,
+          0.027777777777777776,
+          0.0390625,
+          0.011284722222222222,
+          0.10850694444444445,
+          0.20399305555555555,
+          0.3246527777777778,
+          0.057291666666666664,
+          0.005208333333333333
+        ],
+        [
+          0.030381944444444444,
+          0.005208333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.028645833333333332,
+          0.2170138888888889,
+          0.0390625,
+          0.001736111111111111,
+          0.006944444444444444,
+          0.046875,
+          0.3185763888888889,
+          0.2517361111111111,
+          0.05381944444444445
+        ],
+        [
+          0.06163194444444445,
+          0.024305555555555556,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1970486111111111,
+          0.03732638888888889,
+          0.10503472222222222,
+          0.05381944444444445,
+          0.0026041666666666665,
+          0.4288194444444444,
+          0.08940972222222222
+        ]
+      ],
+      "original_operation": {
+        "revision": 2,
+        "record_ids": [],
+        "frame_ref": "26856b44b9a343d69efb558e26ee93da",
+        "quality": "usable",
+        "associated": 0,
+        "created": 0,
+        "unresolved_observation_ids": [
+          "63df0038ff4b4cf092e5d3d58ea512d7",
+          "ffaad2f748ed41ca8f0d26def4f04642",
+          "651742b86ee4423b82f89ef23649ff14",
+          "b1a5e497ef9847518fae063c5ba5cdfa"
+        ]
+      }
+    },
+    {
+      "frame": {
+        "ref": "2e178ea1ec8e49d090fac82c58f0353c",
+        "saved_path": "frames/2e178ea1ec8e49d090fac82c58f0353c.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T18:14:52.043527+00:00",
+        "sha256": "bf02e6bfd6da2aa572e88cc083a8fc38eb4a01a80705c60bbe3db6a9d523ae6b",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "db78201a-6055-4ada-ad0b-5bfebc41a0c1",
+        "capture_elapsed_s": 65.633
+      },
+      "ingested_at": "2026-12-03T18:15:13.885496+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Leftmost book held in the hand",
+            "shelf_context": "",
+            "appearance": "Lime green spine with white capital letters and Tor logo at top",
+            "bbox": [
+              0.302,
+              0.037,
+              0.427,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys",
+            "author": "NAOKI URASAWA",
+            "edition": "1",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Middle book held in the hand",
+            "shelf_context": "",
+            "appearance": "Black spine with bright pink title lettering and teal fore-edge trim",
+            "bbox": [
+              0.371,
+              0.09,
+              0.514,
+              0.985
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Rightmost book held in the hand",
+            "shelf_context": "",
+            "appearance": "Black spine with white script 'Dream' and block letters 'FOSSIL'",
+            "bbox": [
+              0.456,
+              0.095,
+              0.596,
+              0.939
+            ]
+          },
+          {
+            "kind": "item",
+            "title": "",
+            "author": "",
+            "edition": "",
+            "isbn": "",
+            "category": "water bottle",
+            "description": "Large frosted water bottle with purple handle/lid",
+            "location_in_frame": "Lower-left corner of the frame",
+            "shelf_context": "",
+            "appearance": "Frosted translucent plastic container with dark purple plastic top and band",
+            "bbox": [
+              0.0,
+              0.568,
+              0.198,
+              1.0
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.1362847222222222,
+          0.06510416666666667,
+          0.3776041666666667,
+          0.024305555555555556,
+          0.0008680555555555555,
+          0.0,
+          0.0026041666666666665,
+          0.006076388888888889,
+          0.0,
+          0.0,
+          0.001736111111111111,
+          0.0390625,
+          0.0642361111111111,
+          0.08072916666666667,
+          0.2013888888888889
+        ],
+        [
+          0.16319444444444445,
+          0.008680555555555556,
+          0.10069444444444445,
+          0.013020833333333334,
+          0.0008680555555555555,
+          0.008680555555555556,
+          0.06684027777777778,
+          0.036458333333333336,
+          0.021701388888888888,
+          0.019965277777777776,
+          0.050347222222222224,
+          0.10416666666666667,
+          0.1440972222222222,
+          0.2204861111111111,
+          0.04079861111111111
+        ],
+        [
+          0.028645833333333332,
+          0.019097222222222224,
+          0.0,
+          0.0,
+          0.0,
+          0.03298611111111111,
+          0.07899305555555555,
+          0.17708333333333334,
+          0.028645833333333332,
+          0.0078125,
+          0.0234375,
+          0.008680555555555556,
+          0.1015625,
+          0.3246527777777778,
+          0.1684027777777778
+        ],
+        [
+          0.017361111111111112,
+          0.001736111111111111,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.17881944444444445,
+          0.03993055555555555,
+          0.0078125,
+          0.018229166666666668,
+          0.0,
+          0.484375,
+          0.2517361111111111
+        ]
+      ],
+      "original_operation": {
+        "revision": 3,
+        "record_ids": [],
+        "frame_ref": "2e178ea1ec8e49d090fac82c58f0353c",
+        "quality": "usable",
+        "associated": 0,
+        "created": 0,
+        "unresolved_observation_ids": [
+          "bc984c9ec17849c68bd60f1b72fa41c7",
+          "aaea57106386430fa88a12cdbda34e27",
+          "f3e5fd59f06546978a604e36cb19f892",
+          "4feba229b5e14d238c42c80975383669"
+        ]
+      }
+    },
+    {
+      "frame": {
+        "ref": "7dccf73973f44d74b4b97cd6bab92087",
+        "saved_path": "frames/7dccf73973f44d74b4b97cd6bab92087.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T18:15:15.039685+00:00",
+        "sha256": "0c8434062134f58486ce87d5534ae7f3e9e3844c5b5b6ad0b27da95488b752e9",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "db78201a-6055-4ada-ad0b-5bfebc41a0c1",
+        "capture_elapsed_s": 88.6338
+      },
+      "ingested_at": "2026-12-03T18:15:45.070033+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu Translated by Ken Liu",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Held on the left side of the stack of books",
+            "shelf_context": "",
+            "appearance": "Lime green spine with white bold text, TOR logo at the top",
+            "bbox": [
+              0.327,
+              0.0,
+              0.504,
+              0.978
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th century Boys 1",
+            "author": "NAOKI URASAWA",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Held in the middle of the stack of books",
+            "shelf_context": "",
+            "appearance": "Dark red-brown spine with prominent bright pink title text and VIZ logo at the top",
+            "bbox": [
+              0.403,
+              0.035,
+              0.588,
+              0.947
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "",
+            "location_in_frame": "Held on the right side of the stack of books",
+            "shelf_context": "",
+            "appearance": "Black spine with white and grey text, featuring subtitle 'The Complete Stories of Satoshi Kon'",
+            "bbox": [
+              0.485,
+              0.044,
+              0.668,
+              0.902
+            ]
+          },
+          {
+            "kind": "item",
+            "title": "",
+            "author": "",
+            "edition": "",
+            "isbn": "",
+            "category": "water bottle",
+            "description": "Translucent water bottle with a dark blue or purple lid and handle",
+            "location_in_frame": "Bottom-left corner of the frame",
+            "shelf_context": "",
+            "appearance": "Large plastic reusable bottle with purple cap",
+            "bbox": [
+              0.0,
+              0.565,
+              0.198,
+              1.0
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.17274305555555555,
+          0.044270833333333336,
+          0.2795138888888889,
+          0.0234375,
+          0.001736111111111111,
+          0.0008680555555555555,
+          0.0008680555555555555,
+          0.006944444444444444,
+          0.0008680555555555555,
+          0.0,
+          0.004340277777777778,
+          0.06336805555555555,
+          0.03819444444444445,
+          0.1076388888888889,
+          0.2552083333333333
+        ],
+        [
+          0.1310763888888889,
+          0.008680555555555556,
+          0.14930555555555555,
+          0.0234375,
+          0.0008680555555555555,
+          0.0008680555555555555,
+          0.003472222222222222,
+          0.05295138888888889,
+          0.017361111111111112,
+          0.013020833333333334,
+          0.046875,
+          0.09027777777777778,
+          0.14322916666666666,
+          0.24739583333333334,
+          0.07118055555555555
+        ],
+        [
+          0.04774305555555555,
+          0.008680555555555556,
+          0.0008680555555555555,
+          0.0008680555555555555,
+          0.015625,
+          0.017361111111111112,
+          0.012152777777777778,
+          0.11979166666666667,
+          0.026909722222222224,
+          0.012152777777777778,
+          0.04774305555555555,
+          0.058159722222222224,
+          0.1501736111111111,
+          0.2934027777777778,
+          0.18836805555555555
+        ],
+        [
+          0.019097222222222224,
+          0.005208333333333333,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.003472222222222222,
+          0.1796875,
+          0.030381944444444444,
+          0.013020833333333334,
+          0.0078125,
+          0.0,
+          0.4887152777777778,
+          0.2526041666666667
+        ]
+      ],
+      "original_operation": {
+        "revision": 4,
+        "record_ids": [],
+        "frame_ref": "7dccf73973f44d74b4b97cd6bab92087",
+        "quality": "usable",
+        "associated": 0,
+        "created": 0,
+        "unresolved_observation_ids": [
+          "14ecbef701cc42f6867dd097d9b7418a",
+          "82f012cf240a4630b7ec1fd4653e842d",
+          "3d2dd38dcc2540698166909ce4fff9a2",
+          "51f18560b43a455cb87a9cab8a4d8293"
+        ]
+      }
+    },
+    {
+      "frame": {
+        "ref": "6ddb1b5e953b45b08a5e9232b35b2b86",
+        "saved_path": "frames/6ddb1b5e953b45b08a5e9232b35b2b86.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T18:15:45.964805+00:00",
+        "sha256": "f08e9d72db73b5bbafb7285c39730853beb09c9ee148fc276d2f55e8ce203599",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "db78201a-6055-4ada-ad0b-5bfebc41a0c1",
+        "capture_elapsed_s": 119.5358
+      },
+      "ingested_at": "2026-12-03T18:16:04.866798+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "Lime green spine book held upright.",
+            "location_in_frame": "Leftmost book among the three held in hands",
+            "shelf_context": "",
+            "appearance": "Bright lime-green spine with white lettering and black Tor logo at top",
+            "bbox": [
+              0.32,
+              0.0,
+              0.523,
+              0.985
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys",
+            "author": "NAOKI URASAWA",
+            "edition": "1",
+            "isbn": "",
+            "category": "",
+            "description": "Manga spine held between the other two volumes.",
+            "location_in_frame": "Middle book of the three held in hands",
+            "shelf_context": "",
+            "appearance": "Dark brown/black spine with magenta and white text and VIZ logo at the top",
+            "bbox": [
+              0.404,
+              0.044,
+              0.608,
+              0.954
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "Black spine book titled Dream Fossil.",
+            "location_in_frame": "Rightmost book among the three held in hands",
+            "shelf_context": "",
+            "appearance": "Matte black spine with white and silver typography and publisher emblem at the bottom",
+            "bbox": [
+              0.485,
+              0.048,
+              0.686,
+              0.902
+            ]
+          },
+          {
+            "kind": "item",
+            "title": "",
+            "author": "",
+            "edition": "",
+            "isbn": "",
+            "category": "water bottle",
+            "description": "Large plastic water bottle with purple cap mechanism.",
+            "location_in_frame": "Lower-left corner of the image",
+            "shelf_context": "",
+            "appearance": "Translucent container with purple lid and accent band",
+            "bbox": [
+              0.0,
+              0.563,
+              0.198,
+              1.0
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.1310763888888889,
+          0.06336805555555555,
+          0.2378472222222222,
+          0.033854166666666664,
+          0.001736111111111111,
+          0.001736111111111111,
+          0.006944444444444444,
+          0.004340277777777778,
+          0.0008680555555555555,
+          0.0008680555555555555,
+          0.006944444444444444,
+          0.07118055555555555,
+          0.06510416666666667,
+          0.1189236111111111,
+          0.2552083333333333
+        ],
+        [
+          0.10416666666666667,
+          0.004340277777777778,
+          0.12760416666666666,
+          0.036458333333333336,
+          0.0008680555555555555,
+          0.0026041666666666665,
+          0.014756944444444444,
+          0.044270833333333336,
+          0.025173611111111112,
+          0.005208333333333333,
+          0.046875,
+          0.0859375,
+          0.17100694444444445,
+          0.2300347222222222,
+          0.10069444444444445
+        ],
+        [
+          0.04861111111111111,
+          0.019097222222222224,
+          0.003472222222222222,
+          0.008680555555555556,
+          0.006076388888888889,
+          0.024305555555555556,
+          0.021701388888888888,
+          0.0998263888888889,
+          0.027777777777777776,
+          0.013888888888888888,
+          0.046875,
+          0.0703125,
+          0.1857638888888889,
+          0.2361111111111111,
+          0.1875
+        ],
+        [
+          0.005208333333333333,
+          0.0078125,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.004340277777777778,
+          0.1857638888888889,
+          0.0234375,
+          0.009548611111111112,
+          0.0026041666666666665,
+          0.0,
+          0.53125,
+          0.2300347222222222
+        ]
+      ],
+      "original_operation": {
+        "revision": 5,
+        "record_ids": [],
+        "frame_ref": "6ddb1b5e953b45b08a5e9232b35b2b86",
+        "quality": "usable",
+        "associated": 0,
+        "created": 0,
+        "unresolved_observation_ids": [
+          "65b4d6768bde4322b228b40ef441e657",
+          "c4dd99e17e0b4022b349b37431febc01",
+          "2e21abbafdfd48d482be79cb9cfc50b5",
+          "e77b8b4454bf4f10b0c4a764a38e7aab"
+        ]
+      }
+    },
+    {
+      "frame": {
+        "ref": "b02b2b7d31ce47348e0e38e2004a1d58",
+        "saved_path": "frames/b02b2b7d31ce47348e0e38e2004a1d58.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T18:16:06.041159+00:00",
+        "sha256": "261c1d1eb97371daa0a790547f2511c90179eb551fb18050d3f417834eb9ac07",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "db78201a-6055-4ada-ad0b-5bfebc41a0c1",
+        "capture_elapsed_s": 139.6342
+      },
+      "ingested_at": "2026-12-03T18:16:24.231936+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu Translated by Ken Liu",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "Paperback book with a vibrant light green spine held in hand.",
+            "location_in_frame": "Leftmost book held upright by person",
+            "shelf_context": "",
+            "appearance": "Lime green spine with bold white vertical title text and Tor logo at top.",
+            "bbox": [
+              0.323,
+              0.017,
+              0.504,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys",
+            "author": "NAOKI URASAWA",
+            "edition": "1",
+            "isbn": "",
+            "category": "",
+            "description": "Manga volume held between two other books.",
+            "location_in_frame": "Middle book held in hand",
+            "shelf_context": "",
+            "appearance": "Dark spine with magenta and white typography, featuring number '1' and Viz logo at top.",
+            "bbox": [
+              0.403,
+              0.066,
+              0.588,
+              0.984
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "edition": "",
+            "isbn": "",
+            "category": "",
+            "description": "Manga collection with subtitle 'The Complete Stories of Satoshi Kon'.",
+            "location_in_frame": "Rightmost book held in hand",
+            "shelf_context": "",
+            "appearance": "Black spine with white and grey lettering and publisher logo at bottom.",
+            "bbox": [
+              0.484,
+              0.075,
+              0.668,
+              0.937
+            ]
+          },
+          {
+            "kind": "item",
+            "title": "",
+            "author": "",
+            "edition": "",
+            "isbn": "",
+            "category": "water bottle",
+            "description": "Large plastic water bottle or jug with a purple lid mechanism.",
+            "location_in_frame": "Bottom left foreground",
+            "shelf_context": "",
+            "appearance": "Translucent body with purple lid and drinking spout.",
+            "bbox": [
+              0.0,
+              0.567,
+              0.197,
+              1.0
+            ]
+          }
+        ]
+      },
+      "visual_signatures": [
+        [
+          0.109375,
+          0.07465277777777778,
+          0.2508680555555556,
+          0.04600694444444445,
+          0.0008680555555555555,
+          0.0008680555555555555,
+          0.006076388888888889,
+          0.009548611111111112,
+          0.0008680555555555555,
+          0.0008680555555555555,
+          0.006944444444444444,
+          0.06770833333333333,
+          0.04600694444444445,
+          0.1154513888888889,
+          0.2638888888888889
+        ],
+        [
+          0.09288194444444445,
+          0.009548611111111112,
+          0.1154513888888889,
+          0.041666666666666664,
+          0.0008680555555555555,
+          0.001736111111111111,
+          0.013888888888888888,
+          0.06770833333333333,
+          0.028645833333333332,
+          0.016493055555555556,
+          0.043402777777777776,
+          0.0798611111111111,
+          0.14149305555555555,
+          0.2630208333333333,
+          0.08333333333333333
+        ],
+        [
+          0.019965277777777776,
+          0.001736111111111111,
+          0.0,
+          0.003472222222222222,
+          0.005208333333333333,
+          0.035590277777777776,
+          0.03211805555555555,
+          0.15364583333333334,
+          0.029513888888888888,
+          0.018229166666666668,
+          0.049479166666666664,
+          0.04513888888888889,
+          0.1345486111111111,
+          0.2647569444444444,
+          0.2065972222222222
+        ],
+        [
+          0.0,
+          0.0078125,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0008680555555555555,
+          0.0026041666666666665,
+          0.19444444444444445,
+          0.022569444444444444,
+          0.0026041666666666665,
+          0.001736111111111111,
+          0.0,
+          0.5329861111111112,
+          0.234375
+        ]
+      ],
+      "original_operation": {
+        "revision": 6,
+        "record_ids": [],
+        "frame_ref": "b02b2b7d31ce47348e0e38e2004a1d58",
+        "quality": "usable",
+        "associated": 0,
+        "created": 0,
+        "unresolved_observation_ids": [
+          "8b71e9783e244e7da910ac4a6a602198",
+          "ee74960f6c1446498e796c42f1c18041",
+          "c3e220fc5ae44a3898fb512fd1ad3839",
+          "4bc580e242914a4ba9e1072e80b815e4"
+        ]
+      }
+    }
+  ]
+}

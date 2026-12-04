@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Separate tester ISBN pricing</title><link rel="stylesheet" href="/static/styles.css"><script type="module" src="/static/tester.js"></script></head>
+<body><main><section class="panel"><h1>Tester-only ISBN pricing check</h1>
+<p>This is a separate ISBN-assisted experiment after camera capture. It does not verify camera recognition, edit the sweep ISBN, or contribute to claim totals. Stop voice first. Results are included in a separate section of the same sweep's export.</p>
+<p id="testerLocale"></p><p id="testerProvider"></p>
+<form id="testerForm"><label>Captured book<select id="testerBook" required></select></label>
+<label>Printed ISBN<input id="testerIsbn" required maxlength="30" autocomplete="off"></label>
+<label><input id="testerVerified" type="checkbox" required>I manually checked this ISBN on this physical book and its edition.</label>
+<button id="testerRun">Retrieve new and used offers</button></form>
+<p id="testerStatus" role="status"></p><div id="testerResults"></div>
+<p>Return to the capture tab to freeze/export the final packet. Missing provider access or matching offers leaves prices unknown.</p>
+</section></main></body></html>

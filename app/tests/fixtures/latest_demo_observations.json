@@ -1,0 +1,267 @@
+{
+  "label": "Saved observations from user-owned latest demo; not synthetic accuracy evidence",
+  "source_sha256": "bfd5d5cee43f9ca95e8553bbcdaa913d61f60358773d9df7879400ec92297108",
+  "original_active_count": 11,
+  "amendment": {
+    "revision": 8,
+    "record_id": "3ad0a097cfeb4ef594eb77a476e5e11c",
+    "captured_at": "2026-12-03T17:42:43.890734+00:00",
+    "actor": "voice",
+    "before": {
+      "excluded": false,
+      "exclusion_reason": ""
+    },
+    "after": {
+      "excluded": true,
+      "exclusion_reason": "Skip the book on the right. It's borrowed."
+    },
+    "source_turn_id": "9d9af2d16f614fbf9f9ca33c33eef285",
+    "quote": "Skip the book on the right. It's borrowed."
+  },
+  "frames": [
+    {
+      "frame": {
+        "ref": "37c04631d7b545f4a0c5a8b810502d65",
+        "saved_path": "frames/37c04631d7b545f4a0c5a8b810502d65.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T17:41:28.237365+00:00",
+        "sha256": "a00e81a83863b60f6ec27576892263a6627b1262a8c1e8dd3283472d0245c4cb",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "e5129c5b-ab4a-469c-94c0-be336a4b3f82",
+        "capture_elapsed_s": 0.2238
+      },
+      "ingested_at": "2026-12-03T17:41:50.770074+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "The Three-Body Problem",
+            "author": "",
+            "location_in_frame": "Frame analysis candidate; location: held in the person's hands on the left of the stack; quality: usable",
+            "shelf_context": "",
+            "appearance": "Lime green spine with white block lettering",
+            "bbox": [
+              0.472,
+              0.422,
+              0.584,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys",
+            "author": "",
+            "location_in_frame": "Frame analysis candidate; location: held in the person's hands in the middle of the three books; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black spine with pink/purple and white text",
+            "bbox": [
+              0.536,
+              0.49,
+              0.628,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "",
+            "author": "",
+            "location_in_frame": "Frame analysis candidate; location: held in the person's hands on the right of the stack; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black spine with white stylized lettering",
+            "bbox": [
+              0.58,
+              0.491,
+              0.686,
+              1.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "frame": {
+        "ref": "b1be69878908455db5497701c72c03c8",
+        "saved_path": "frames/b1be69878908455db5497701c72c03c8.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T17:41:54.641811+00:00",
+        "sha256": "fa3095f6f83a6915ee4d3b5334138d7b955eac15654985811336400236248579",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "e5129c5b-ab4a-469c-94c0-be336a4b3f82",
+        "capture_elapsed_s": 26.6229
+      },
+      "ingested_at": "2026-12-03T17:42:21.306709+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu",
+            "location_in_frame": "Frame analysis candidate; location: Leftmost of the three books held in the center; quality: usable",
+            "shelf_context": "",
+            "appearance": "Lime green spine with white and grey lettering, Tor logo at the top.",
+            "bbox": [
+              0.401,
+              0.0,
+              0.485,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys 1",
+            "author": "NAOKI URASAWA",
+            "location_in_frame": "Frame analysis candidate; location: Middle book of the three books held in the center; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black spine with magenta/pink title text and white author name.",
+            "bbox": [
+              0.484,
+              0.108,
+              0.561,
+              0.982
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "location_in_frame": "Frame analysis candidate; location: Rightmost of the three books held in the center; quality: usable",
+            "shelf_context": "",
+            "appearance": "Dark spine with 'Dream FOSSIL' title and 'The Complete Stories of Satoshi Kon'.",
+            "bbox": [
+              0.559,
+              0.122,
+              0.648,
+              0.975
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "frame": {
+        "ref": "5b96b70298f84da28d88b26605afb1f7",
+        "saved_path": "frames/5b96b70298f84da28d88b26605afb1f7.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T17:42:27.135877+00:00",
+        "sha256": "edbddbfe0336dc865c3dc7d7ef0ed28e8ed8626d612828831c949fc0655cb018",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "e5129c5b-ab4a-469c-94c0-be336a4b3f82",
+        "capture_elapsed_s": 59.1233
+      },
+      "ingested_at": "2026-12-03T17:42:51.891236+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu Translated by Ken Liu",
+            "location_in_frame": "Frame analysis candidate; location: Leftmost book held up in hand; quality: usable",
+            "shelf_context": "",
+            "appearance": "Lime green spine with white uppercase text and a Tor logo at the top",
+            "bbox": [
+              0.378,
+              0.016,
+              0.469,
+              1.0
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys 1",
+            "author": "NAOKI URASAWA",
+            "location_in_frame": "Frame analysis candidate; location: Center book held up in hand; quality: usable",
+            "shelf_context": "",
+            "appearance": "Black/dark spine with pink and white text and a VIZ logo at the top",
+            "bbox": [
+              0.457,
+              0.133,
+              0.546,
+              0.97
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "location_in_frame": "Frame analysis candidate; location: Rightmost book held up in hand; quality: usable",
+            "shelf_context": "",
+            "appearance": "Dark spine with white and light blue text reading 'Dream FOSSIL' and 'The Complete Stories of Satoshi Kon'",
+            "bbox": [
+              0.529,
+              0.142,
+              0.626,
+              0.961
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "frame": {
+        "ref": "8373743d9cda44ebae94720eb15b2ab7",
+        "saved_path": "frames/8373743d9cda44ebae94720eb15b2ab7.jpg",
+        "timestamp_s": null,
+        "captured_at": "2026-12-03T17:42:58.133237+00:00",
+        "sha256": "9fbd96a6e201e075409a60cbfc4821c540b23e99b928743107c1b287eb5108c5",
+        "width_px": 960,
+        "height_px": 540,
+        "capture_session_id": "e5129c5b-ab4a-469c-94c0-be336a4b3f82",
+        "capture_elapsed_s": 90.1195
+      },
+      "ingested_at": "2026-12-03T17:43:08.122374+00:00",
+      "analysis": {
+        "quality": "usable",
+        "candidates": [
+          {
+            "kind": "book",
+            "title": "THE THREE-BODY PROBLEM",
+            "author": "Cixin Liu Translated by Ken Liu",
+            "location_in_frame": "Frame analysis candidate; location: held vertically on the leftmost side of the stack of books; quality: usable",
+            "shelf_context": "",
+            "appearance": "bright lime green spine with white and dark text and Tor logo at top",
+            "bbox": [
+              0.37,
+              0.065,
+              0.476,
+              0.88
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "20th Century Boys 1",
+            "author": "NAOKI URASAWA",
+            "location_in_frame": "Frame analysis candidate; location: held vertically in the middle of the book stack; quality: usable",
+            "shelf_context": "",
+            "appearance": "dark purple and black spine with bright magenta and white text",
+            "bbox": [
+              0.437,
+              0.191,
+              0.531,
+              0.889
+            ]
+          },
+          {
+            "kind": "book",
+            "title": "Dream FOSSIL",
+            "author": "Satoshi Kon",
+            "location_in_frame": "Frame analysis candidate; location: held vertically on the rightmost side of the stack of books; quality: usable",
+            "shelf_context": "",
+            "appearance": "black spine with white lettering and 'The Complete Stories of Satoshi Kon' subtitle",
+            "bbox": [
+              0.505,
+              0.174,
+              0.603,
+              0.852
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

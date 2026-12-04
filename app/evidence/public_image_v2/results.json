@@ -1,0 +1,108 @@
+{
+  "label": "Third-party bookshelf image evaluation",
+  "scored_at": "2026-12-03T17:07:34.678997+00:00",
+  "matched_archive_images": 406,
+  "selected_images": 3,
+  "selected_annotation_book_instances": 85,
+  "completed_images": 3,
+  "api_calls_attempted": 3,
+  "errors": [],
+  "all_selected_images_complete": true,
+  "per_image": [
+    {
+      "image_id": "20221128_100257_0.jpg",
+      "status": "ok",
+      "annotated_book_regions": 24,
+      "predicted_book_candidates": 25,
+      "signed_count_error": 1,
+      "absolute_count_error": 1,
+      "count_error_denominator": 24,
+      "relative_count_error": 0.041666666666666664,
+      "all_annotated_titles": {
+        "matched_titles": 17,
+        "denominator": 24,
+        "recall": 0.7083333333333334,
+        "predicted_nonempty_title_claims": 24,
+        "unmatched_title_claims": 7,
+        "excluded_book_rows_without_catalog_title": 0,
+        "definition": "Exact NFKC/casefold/whitespace-normalized title multiset overlap within this image; not spatial instance matching or a human-legible denominator."
+      },
+      "human_legible_titles": {
+        "status": "not_evaluated",
+        "reason": "No frozen pre-prediction human legibility labels."
+      }
+    },
+    {
+      "image_id": "20221128_100257_1.jpg",
+      "status": "ok",
+      "annotated_book_regions": 30,
+      "predicted_book_candidates": 30,
+      "signed_count_error": 0,
+      "absolute_count_error": 0,
+      "count_error_denominator": 30,
+      "relative_count_error": 0.0,
+      "all_annotated_titles": {
+        "matched_titles": 24,
+        "denominator": 30,
+        "recall": 0.8,
+        "predicted_nonempty_title_claims": 29,
+        "unmatched_title_claims": 5,
+        "excluded_book_rows_without_catalog_title": 0,
+        "definition": "Exact NFKC/casefold/whitespace-normalized title multiset overlap within this image; not spatial instance matching or a human-legible denominator."
+      },
+      "human_legible_titles": {
+        "status": "not_evaluated",
+        "reason": "No frozen pre-prediction human legibility labels."
+      }
+    },
+    {
+      "image_id": "20221128_100324_1.jpg",
+      "status": "ok",
+      "annotated_book_regions": 31,
+      "predicted_book_candidates": 31,
+      "signed_count_error": 0,
+      "absolute_count_error": 0,
+      "count_error_denominator": 31,
+      "relative_count_error": 0.0,
+      "all_annotated_titles": {
+        "matched_titles": 15,
+        "denominator": 31,
+        "recall": 0.4838709677419355,
+        "predicted_nonempty_title_claims": 30,
+        "unmatched_title_claims": 15,
+        "excluded_book_rows_without_catalog_title": 0,
+        "definition": "Exact NFKC/casefold/whitespace-normalized title multiset overlap within this image; not spatial instance matching or a human-legible denominator."
+      },
+      "human_legible_titles": {
+        "status": "not_evaluated",
+        "reason": "No frozen pre-prediction human legibility labels."
+      }
+    }
+  ],
+  "completed_images_all_annotated_titles": {
+    "matched_titles": 56,
+    "denominator": 85,
+    "recall": 0.6588235294117647
+  },
+  "full_selected_sample_title_recall": 0.6588235294117647,
+  "completed_images_count_absolute_error_sum": 1,
+  "completed_images_count_denominator": 85,
+  "unevaluated": [
+    "physical measurements",
+    "room area",
+    "full-sweep performance",
+    "cross-photo physical-copy reconciliation",
+    "spatial instance title accuracy",
+    "human-legible title accuracy"
+  ],
+  "legibility_status": "unlabelled; human-legible metric not evaluated",
+  "catalog_calls": 0,
+  "cost": null,
+  "limitations": [
+    "Fixed small third-party sample; no tuning or assignment accuracy claim.",
+    "Annotation count is single-book annotation-region count, not independently verified exhaustive visibility.",
+    "Exact title multiset scoring may penalize subtitle/orthographic differences; no fuzzy post-hoc changes.",
+    "960-pixel inputs may make originally legible spines unreadable.",
+    "MIT repository license retained; images are excluded from submission bundles."
+  ]
+}

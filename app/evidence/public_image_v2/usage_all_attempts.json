@@ -1,0 +1,103 @@
+{
+  "label": "Third-party bookshelf image evaluation",
+  "api_calls": 4,
+  "errors": 1,
+  "successful_images": 3,
+  "records": [
+    {
+      "run": "library_dataset",
+      "image_id": "20221128_100257_0.jpg",
+      "status": "error",
+      "latency_ms": 49444.401,
+      "usage": {
+        "candidates_token_count": 2392,
+        "prompt_token_count": 1401,
+        "thoughts_token_count": 2119,
+        "total_token_count": 5912,
+        "prompt_tokens_details": [
+          {
+            "modality": "IMAGE",
+            "token_count": 1100
+          },
+          {
+            "modality": "TEXT",
+            "token_count": 301
+          }
+        ]
+      },
+      "cost": null
+    },
+    {
+      "run": "library_dataset_v2",
+      "image_id": "20221128_100257_0.jpg",
+      "status": "ok",
+      "latency_ms": 61927.942,
+      "usage": {
+        "candidates_token_count": 3856,
+        "prompt_token_count": 1426,
+        "thoughts_token_count": 2243,
+        "total_token_count": 7525,
+        "prompt_tokens_details": [
+          {
+            "modality": "IMAGE",
+            "token_count": 1100
+          },
+          {
+            "modality": "TEXT",
+            "token_count": 326
+          }
+        ]
+      },
+      "cost": null
+    },
+    {
+      "run": "library_dataset_v2",
+      "image_id": "20221128_100257_1.jpg",
+      "status": "ok",
+      "latency_ms": 49990.343,
+      "usage": {
+        "candidates_token_count": 2885,
+        "prompt_token_count": 1418,
+        "thoughts_token_count": 3954,
+        "total_token_count": 8257,
+        "prompt_tokens_details": [
+          {
+            "modality": "IMAGE",
+            "token_count": 1092
+          },
+          {
+            "modality": "TEXT",
+            "token_count": 326
+          }
+        ]
+      },
+      "cost": null
+    },
+    {
+      "run": "library_dataset_v2",
+      "image_id": "20221128_100324_1.jpg",
+      "status": "ok",
+      "latency_ms": 40261.817,
+      "usage": {
+        "candidates_token_count": 4532,
+        "prompt_token_count": 1409,
+        "thoughts_token_count": 1940,
+        "total_token_count": 7881,
+        "prompt_tokens_details": [
+          {
+            "modality": "IMAGE",
+            "token_count": 1083
+          },
+          {
+            "modality": "TEXT",
+            "token_count": 326
+          }
+        ]
+      },
+      "cost": null
+    }
+  ],
+  "total_tokens": 29575,
+  "cost": null,
+  "cost_reason": "SDK exposes no billed monetary amount; provider billing reconciliation required."
+}

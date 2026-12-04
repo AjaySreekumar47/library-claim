@@ -1,0 +1,13 @@
+{
+  "label": "Supplemental pricing check with a manually verified ISBN",
+  "status": "blocked",
+  "checked_at": "2026-12-04T18:30:48.320826+00:00",
+  "country": "US",
+  "currency": "USD",
+  "manually_verified_isbn": null,
+  "new_offer": null,
+  "used_offer": null,
+  "provider_requests": 0,
+  "blocker": "LIBRARY_EBAY_ACCESS_TOKEN absent from this process; local tester server on 4180/8000 unreachable. Production authorization could not be verified. Existing provider raises: eBay application token is not configured; no offer was retrieved.",
+  "scope": "Separate submission evidence only; frozen demo packet and claim totals unchanged. No ISBN supplied or represented as verified; no offer retrieval timestamp or condition invented."
+}

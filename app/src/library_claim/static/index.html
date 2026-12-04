@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Library fieldwork</title><link rel="stylesheet" href="/static/styles.css"><script type="module" src="/static/app.js"></script></head>
+<body>
+<header><div><span class="eyebrow">CONTENTS CLAIM · FIELDWORK</span><h1>Your library, one shelf at a time.</h1><p>Collect what you can see. Correct what needs changing. Keep the evidence.</p></div><span class="badge">Provisional sweep</span></header>
+<main>
+  <section class="setup panel" aria-label="Sweep controls">
+    <div><h2>Sweep workspace</h2><p id="connection" role="status" aria-live="polite">Preparing workspace…</p><p id="credentials" class="muted"></p></div>
+    <div class="actions"><button id="start" disabled>Start voice</button><button id="stop" class="secondary" disabled>Stop voice</button><button id="camera" class="secondary" disabled>Show camera</button><button id="snapshot" class="secondary" disabled>Save frame</button><a id="export" class="button secondary" hidden>Export partial packet</a><button id="new" class="quiet" disabled>New sweep</button></div>
+    <p id="feedback" role="alert"></p>
+    <p id="savedLocale">Locale not confirmed.</p>
+    <a id="testerLink" href="/tester" target="_blank" rel="noopener">Separate tester ISBN pricing page (after capture)</a>
+    <details><summary>Small live demo — your own three-book setup</summary>
+      <p>Start an external continuous screen recording first. This button creates a fresh empty timed sweep. Keep the recording unedited, show all three books together, speak to the guide, and retain errors. Stop and freeze the packet at the end; do not manually repair its inventory for the demonstration.</p>
+      <button id="beginDemo" type="button">Start fresh timed demo</button>
+      <button id="finishDemo" type="button" disabled>Stop and freeze demo packet</button>
+      <a id="demoExport" hidden>Download frozen demo JSON/HTML/evidence</a>
+      <p id="demoStatus" role="status"></p>
+    </details>
+    <label><input id="denseCapture" type="checkbox">Preserve denser local sweep frames (target 2 fps; up to 1920 px; 1800-frame limit)</label>
+    <a id="captureExport" hidden>Export all capture frames for reconstruction</a>
+    <details><summary>Numeric planar measurement — reviewed annotations required</summary>
+      <p>Conditional estimator for coplanar objects only. Use a known rectangular reference or documented shelf dimensions visible in the same plane. Do not paste room/book ground-truth measurements. General 3-D reconstruction is unavailable.</p>
+      <p>Select a saved frame, then click visible corners/boundaries below to collect normalized image coordinates. See MEASUREMENT_METHOD.md for the annotation manifest contract and required straight-edge checks.</p>
+      <button type="button" id="loadMeasurementImage">Load selected frame</button>
+      <button type="button" id="restoreMeasurement">Restore saved measurement annotation</button>
+      <button type="button" id="clearMeasurementPoints">Clear points</button>
+      <button type="button" id="undoMeasurementPoint">Undo last current point</button>
+      <p>Stop voice and camera first. Use the saved image from this sweep. Paper and spine faces must be flat and coplanar. Mark only visible boundaries.</p>
+      <label>Reference preset<select id="paperPreset"><option value="">Custom dimensions</option><option value="US Letter (portrait)" selected>US Letter (portrait)</option></select></label>
+      <label>Reference width (cm)<input id="paperWidth" type="number" min="0.01" step="any" value="21.59"></label>
+      <label>Reference height (cm)<input id="paperHeight" type="number" min="0.01" step="any" value="27.94"></label>
+      <label><input id="paperConfirmed" type="checkbox">I confirm this is a flat reference of these dimensions, aligned with the marked spine faces, and each marked spine matches its selected inventory record.</label>
+      <div class="actions"><button id="markPaper" type="button">1. Mark paper corners</button><button id="markEdge" type="button">2. Mark a straight edge (5 points)</button></div>
+      <label>Edge group to replace<select id="replaceEdgeIndex"><option value="0">Edge 1</option><option value="1">Edge 2</option><option value="2">Edge 3</option></select></label><button id="replaceEdge" type="button">Replace selected edge (5 points)</button>
+      <label>Book to measure<select id="spineBook"></select></label><button id="markSpine" type="button">3. Mark this spine (4 corners)</button>
+      <button id="removeSpine" type="button">Remove selected spine boundary</button>
+      <p id="annotationGuide" role="status">Select a saved frame in the filmstrip, then Load selected frame.</p>
+      <label>Annotation zoom<select id="annotationZoom"><option value="1">Fit (100%)</option><option value="1.5">150%</option><option value="2">200%</option><option value="3">300%</option><option value="4">400%</option></select></label>
+      <p>Scroll within the image when zoomed. Drag numbered handles to adjust actual marks. Corner order: 1 top-left, 2 top-right, 3 bottom-right, 4 bottom-left. Red outlines indicate crossings. Dashed edge guides join endpoints only; they never straighten your clicks.</p>
+      <p id="outlineStatus" role="status"></p>
+      <div id="measurementViewport"><div id="measurementSurface"><img id="measurementImage" alt="Selected saved measurement frame" draggable="false" hidden><svg id="measurementOverlay" preserveAspectRatio="none" aria-hidden="true"></svg><div id="annotationCrossX"></div><div id="annotationCrossY"></div></div></div>
+      <pre id="measurementPoints"></pre>
+      <form id="planarForm" novalidate><details><summary>Last submitted annotation manifest</summary><textarea id="planarManifest" rows="8" readonly></textarea></details><p id="annotationAttempt" role="status" aria-live="polite">No computation in this page yet.</p><button id="runPlanar" type="button">Compute supported measurements</button></form>
+      <p id="annotationResult" role="alert" aria-live="assertive"></p>
+      <details><summary>Last backend-saved measurement — may differ from current marks</summary><p id="planarStatus"></p></details>
+    </details>
+    <details><summary>Measurement evidence — readiness only</summary>
+      <p>Register evidence without estimating geometry. This action clears prior numeric estimates and records readiness blockers. For supported coplanar evidence, use Numeric planar measurement above. Do not enter ground-truth room or book measurements.</p>
+      <form id="measurementForm">
+        <p>Optional known-size rigid board: select its saved frame in the capture panel, then enter the board specification below. These are anchor dimensions, not room predictions.</p>
+        <label>Anchor description<input id="anchorDescription" maxlength="1000"></label>
+        <label>Anchor width (metres)<input id="anchorWidth" type="number" min="0.00000001" step="any"></label>
+        <label>Anchor height (metres)<input id="anchorHeight" type="number" min="0.00000001" step="any"></label>
+        <label>Source of the anchor's actual dimensions<input id="anchorSource" maxlength="2000"></label>
+        <label>Observed room shape<select id="roomShape"><option value="unknown">Unknown</option><option value="rectangular">Reported rectangular</option><option value="non_rectangular">Non-rectangular</option></select></label>
+        <label>Wall coverage<select id="wallCoverage"><option value="unknown">Unknown</option><option value="incomplete">Incomplete</option><option value="reported_complete">I believe all walls are visible (not verified geometry)</option></select></label>
+        <label>Supporting wall frames from this sweep<select id="measurementFrames" multiple></select></label>
+        <button id="assessMeasurement">Record evidence and assess readiness</button>
+      </form><p id="measurementStatus" role="status">No readiness assessment recorded.</p>
+    </details>
+    <details><summary>Sourced pricing and country comparison</summary>
+      <p>Stop voice before pricing so inventory stays stable. Offers are asking prices, excluding shipping and additional checkout fees. Books require an evidenced ISBN. Select exactly 10 book cards for a second-country comparison.</p>
+      <form id="pricingForm">
+        <label>Sweep country (two-letter code)<input id="priceCountry" required pattern="[A-Z]{2}" maxlength="2"></label>
+        <label>Sweep currency (three-letter code)<input id="priceCurrency" required pattern="[A-Z]{3}" maxlength="3"></label>
+        <label>Second country (optional)<input id="secondCountry" pattern="[A-Z]{2}" maxlength="2"></label>
+        <label>Second currency<input id="secondCurrency" pattern="[A-Z]{3}" maxlength="3"></label>
+        <label>High-value appraisal threshold in sweep currency (optional)<input id="appraisalThreshold" type="number" min="0.00000001" step="any"></label>
+        <button id="priceRun">Retrieve sourced prices</button>
+      </form><p id="pricingStatus" role="status"></p>
+    </details>
+  </section>
+  <div class="workspace">
+    <section class="capture panel"><div class="section-heading"><h2>View & conversation</h2><span id="cameraState" class="muted">Camera off</span></div>
+      <div class="viewfinder"><video id="preview" autoplay playsinline muted hidden></video><p id="cameraHint">Show a shelf, then move closer to each readable spine.</p></div>
+      <p class="muted">Camera frames are saved on this computer. During a voice session, microphone audio and camera frames are sent to Google Gemini.</p>
+      <div id="frames" class="filmstrip" aria-label="Recent saved frames"></div>
+      <h3>Conversation</h3><div id="transcript" class="transcript" aria-live="polite"></div><p id="partial" class="muted"></p>
+      <form id="talk"><label for="message">Type a turn or correction</label><div class="input-row"><input id="message" maxlength="8000" placeholder="Name the record and the correction" autocomplete="off"><button id="send" disabled>Send</button></div></form>
+    </section>
+    <section class="inventory panel"><div class="section-heading"><div><h2>Provisional inventory</h2><p id="inventorySummary" class="muted">No observations collected.</p></div><span id="revision" class="badge">Revision 0</span></div>
+      <p class="notice">Counts remain provisional. Strongly supported repeat views are associated; uncertain copies stay separate for review. Catalog work matches do not verify editions. Prices remain unknown until supported offers are retrieved; dimensions remain unknown.</p>
+      <p id="analysisStatus" role="status" aria-live="polite">Frame analysis starts with live voice and camera.</p>
+      <div id="records" class="records"><p class="empty">Start a sweep or add an observation. Nothing is prefilled.</p></div>
+      <details><summary>Add an observation yourself</summary>
+        <form id="observe"><label>Type<select id="kind"><option value="book">Book · one physical copy</option><option value="item">Non-book item · one object</option></select></label>
+          <label id="nameLabel">Provisional title / description<input id="name" maxlength="2000" autocomplete="off"></label>
+          <label>Shelf / item category<input id="location" maxlength="2000" autocomplete="off"></label>
+          <label>Source<select id="basis"><option value="user">My statement</option><option value="visual">Selected saved frame</option></select></label>
+          <label>Saved frame<select id="frameChoice"><option value="">No frame selected</option></select></label>
+          <button id="add" disabled>Add provisional record</button></form>
+      </details>
+      <h3>Latest corrections</h3><div id="amendments" class="muted">No corrections saved.</div>
+      <h3>Stages</h3><dl id="stages"></dl>
+      <details><summary>Review queue · unresolved candidates</summary><div id="reviewQueue"></div></details>
+    </section>
+  </div>
+</main>
+<dialog id="editDialog"><form id="editForm"><h2>Edit selected record</h2><p id="editingId" class="muted"></p><div id="editFields"></div><p>Only explicit identity and location fields change. Evidence remains attached; an amendment is saved.</p><div class="actions"><button id="saveEdit">Save correction</button><button type="button" id="cancelEdit" class="secondary">Cancel</button></div></form></dialog>
+<footer>Partial contents documentation · human review required · no insurer submission</footer>
+</body></html>

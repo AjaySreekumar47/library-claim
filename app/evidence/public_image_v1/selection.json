@@ -1,0 +1,39 @@
+{
+  "label": "Third-party bookshelf image evaluation",
+  "frozen_at": "2026-12-03T16:42:28.747815+00:00",
+  "repository_commit": "24a16b1a93faaafab726e771143ba6f5a2c6c16c",
+  "annotation_sha256": "2aa291e412954f22c66f7c65a3315d99b9ee9cd19dbd2df7b67d1a85f397dae3",
+  "archive_image_count": 767,
+  "matched_image_count": 406,
+  "eligible_image_count": 222,
+  "selection_rule": "Lexicographically sorted exact-basename-matched split images, no segmentation_merged_books=True rows, positive not_book=False rows; shortest prefix reaching >=60 book annotation rows. Independent images; no cross-photo deduplication.",
+  "selected_annotated_books": 85,
+  "images": [
+    {
+      "image_id": "20221128_100257_0.jpg",
+      "archive_member": "20221128_100257_0.jpg",
+      "sha256": "2ea9022c018c1ebdc2280d82efe8e4365b7b8874bbfd7d696ca495fda292e26d",
+      "bytes": 2075959,
+      "annotated_book_rows": 24,
+      "not_book_rows": 3
+    },
+    {
+      "image_id": "20221128_100257_1.jpg",
+      "archive_member": "20221128_100257_1.jpg",
+      "sha256": "3008197b89ddbbbf86aff586086ac6f4824aace3142acb8066049aad9ade4b9f",
+      "bytes": 1664947,
+      "annotated_book_rows": 30,
+      "not_book_rows": 0
+    },
+    {
+      "image_id": "20221128_100324_1.jpg",
+      "archive_member": "20221128_100324_1.jpg",
+      "sha256": "4208f44f37c855b84789ba5495524b86076cfb90b7915ba8f08f415338a9b126",
+      "bytes": 1973005,
+      "annotated_book_rows": 31,
+      "not_book_rows": 0
+    }
+  ],
+  "legibility": "not labelled by dataset; no human judgments yet; all-annotated-title scoring only unless a blinded human sheet is frozen before pilot",
+  "redistribution": "Downloaded images remain under ignored app/data/third_party; excluded from submission exports."
+}

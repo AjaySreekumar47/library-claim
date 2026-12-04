@@ -1,0 +1,7 @@
+{
+  "label": "SYNTHETIC scoring logic check, not real-world accuracy",
+  "passed": true,
+  "checked_at": "2026-12-03T16:47:19.466431+00:00",
+  "scoring_code_sha256": "64a703344b62948aa0e0e6940b9528f38e8fc5fe859b6be7c4fcbf279c123da7",
+  "api_calls": 0
+}
